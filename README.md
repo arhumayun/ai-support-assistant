@@ -306,4 +306,8 @@ institutional SSO, managed secrets, multi-node availability, or automatic rollba
 - Saima Farooq: Assessment 2 solution architecture and project owner.
 - Additional team members: Ali Raza, Razeen Naseer, Mohammed Sohaib
 
-The Git history and this section must agree before the final assessment submission.
+Saima Farooq: solution architecture from Assessment 2, which formed the foundation of this project. Contributed to model training, the RAG knowledge-base pipeline, release evidence collection, and the preparation of operational documentation for the report.
+Ali Raza Humayun: repository setup and core implementation; citation handling in chat; Kubernetes deployment and the autoscaling.
+Mohammad Sohaib Iftikhar: router pipeline updates; deployment and monitoring rehearsal on Windows with WSL2. Report structure and editing.
+Razeen Naseer: chat API endpoints; clean-clone rehearsal and setup fixes; staff ticket data and the endpoint benchmark.
+
