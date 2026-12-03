@@ -1,0 +1,161 @@
+{
+  "cases": [
+    {
+      "citations": [
+        "synthetic://staff/registry#dc0b5568a2b9a9dddded7144272e950d"
+      ],
+      "question_id": "staff-registry-q1",
+      "recall": 1.0,
+      "retrieved_document_ids": [
+        "staff-registry-001"
+      ]
+    },
+    {
+      "citations": [
+        "synthetic://staff/finance#bfe7730a37a54e7ceeff2035d2f9e100"
+      ],
+      "question_id": "staff-finance-q1",
+      "recall": 1.0,
+      "retrieved_document_ids": [
+        "staff-finance-001"
+      ]
+    },
+    {
+      "citations": [
+        "synthetic://staff/it#03edbbccdfab611c16f20fb95d1cc93d",
+        "synthetic://staff/it#27c2ed2bd3b23bacc85249911d20683f",
+        "synthetic://staff/it#142c0d61699a500f7ecd19da93f2167c",
+        "synthetic://staff/it#98da8e436aedd9cbfed2a8d9ecee69ed",
+        "synthetic://staff/it#4dd7b9d8161e3b8a7330cd5e53d555bb"
+      ],
+      "question_id": "staff-it-q1",
+      "recall": 1.0,
+      "retrieved_document_ids": [
+        "staff-it-001",
+        "staff-it-001",
+        "staff-it-001",
+        "staff-it-001",
+        "staff-it-001"
+      ]
+    },
+    {
+      "citations": [
+        "synthetic://staff/it#3bfbdc68a71ea45a9dca518dc83a69fe",
+        "synthetic://staff/it#1320e5ecaab26cbdea0c283ad9ecfa31",
+        "synthetic://staff/it#45aff3a482e0b428b1bf8368d2694a60",
+        "synthetic://staff/it#142c0d61699a500f7ecd19da93f2167c",
+        "synthetic://staff/it#27c2ed2bd3b23bacc85249911d20683f"
+      ],
+      "question_id": "staff-it-q2",
+      "recall": 1.0,
+      "retrieved_document_ids": [
+        "staff-it-001",
+        "staff-it-001",
+        "staff-it-001",
+        "staff-it-001",
+        "staff-it-001"
+      ]
+    },
+    {
+      "citations": [
+        "synthetic://staff/it#45aff3a482e0b428b1bf8368d2694a60",
+        "synthetic://staff/it#ed7105d8bd0c82bf87640736bb533979",
+        "synthetic://staff/it#1320e5ecaab26cbdea0c283ad9ecfa31",
+        "synthetic://staff/it#03edbbccdfab611c16f20fb95d1cc93d",
+        "synthetic://staff/it#3bfbdc68a71ea45a9dca518dc83a69fe"
+      ],
+      "question_id": "staff-it-q3",
+      "recall": 1.0,
+      "retrieved_document_ids": [
+        "staff-it-001",
+        "staff-it-001",
+        "staff-it-001",
+        "staff-it-001",
+        "staff-it-001"
+      ]
+    },
+    {
+      "citations": [
+        "synthetic://staff/it#d864ec88f62029e471fee8fa68dd217f",
+        "synthetic://staff/it#1320e5ecaab26cbdea0c283ad9ecfa31",
+        "synthetic://staff/it#3f7af0a913730ec4fa0d56ca7dee4aca",
+        "synthetic://staff/it#3bfbdc68a71ea45a9dca518dc83a69fe",
+        "synthetic://staff/it#142c0d61699a500f7ecd19da93f2167c"
+      ],
+      "question_id": "staff-it-q4",
+      "recall": 1.0,
+      "retrieved_document_ids": [
+        "staff-it-001",
+        "staff-it-001",
+        "staff-it-001",
+        "staff-it-001",
+        "staff-it-001"
+      ]
+    },
+    {
+      "citations": [
+        "synthetic://staff/it#98da8e436aedd9cbfed2a8d9ecee69ed",
+        "synthetic://staff/it#27c2ed2bd3b23bacc85249911d20683f",
+        "synthetic://staff/it#142c0d61699a500f7ecd19da93f2167c",
+        "synthetic://staff/it#ed7105d8bd0c82bf87640736bb533979",
+        "synthetic://staff/it#4dd7b9d8161e3b8a7330cd5e53d555bb"
+      ],
+      "question_id": "staff-it-q5",
+      "recall": 1.0,
+      "retrieved_document_ids": [
+        "staff-it-001",
+        "staff-it-001",
+        "staff-it-001",
+        "staff-it-001",
+        "staff-it-001"
+      ]
+    },
+    {
+      "citations": [
+        "synthetic://staff/it#27c2ed2bd3b23bacc85249911d20683f",
+        "synthetic://staff/it#98da8e436aedd9cbfed2a8d9ecee69ed",
+        "synthetic://staff/it#1320e5ecaab26cbdea0c283ad9ecfa31",
+        "synthetic://staff/it#142c0d61699a500f7ecd19da93f2167c",
+        "synthetic://staff/it#4dd7b9d8161e3b8a7330cd5e53d555bb"
+      ],
+      "question_id": "staff-it-q6",
+      "recall": 1.0,
+      "retrieved_document_ids": [
+        "staff-it-001",
+        "staff-it-001",
+        "staff-it-001",
+        "staff-it-001",
+        "staff-it-001"
+      ]
+    },
+    {
+      "citations": [
+        "synthetic://staff/facilities#7a8484e15c5747dc93a632f37c53de43"
+      ],
+      "question_id": "staff-facilities-q1",
+      "recall": 1.0,
+      "retrieved_document_ids": [
+        "staff-facilities-001"
+      ]
+    },
+    {
+      "citations": [
+        "synthetic://staff/hr#79a4e9a317c4ea08520aba6818240558"
+      ],
+      "question_id": "staff-hr-q1",
+      "recall": 1.0,
+      "retrieved_document_ids": [
+        "staff-hr-001"
+      ]
+    }
+  ],
+  "metrics": {
+    "answer_groundedness": 1.0,
+    "citation_correctness": 1.0,
+    "mrr": 1.0,
+    "ndcg": 2.1690754713276355,
+    "recall_at_k": 1.0,
+    "retrieval_latency_ms": 327.0636833025492,
+    "unauthorized_cross_audience_rate": 0.0
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "audience": "student",
+  "chunk_count": 5,
+  "chunking": {
+    "method": "heading",
+    "overlap": 20,
+    "size": 120
+  },
+  "configuration": "configs/rag/student.toml",
+  "document_count": 5,
+  "documents": [
+    {
+      "access_level": "student",
+      "approval_status": "approved",
+      "audience": "student",
+      "content_hash": "e052f9cb7cd367823da73cf9923d0dba49da631239533ec15bca87d9bc88975f",
+      "department": "Careers",
+      "document_id": "student-careers-001",
+      "effective_date": "2026-01-01",
+      "review_date": "2027-12-31",
+      "source": "synthetic://student/careers",
+      "source_version": "2026.11"
+    },
+    {
+      "access_level": "student",
+      "approval_status": "approved",
+      "audience": "student",
+      "content_hash": "7e10435ecf57ff753cbf0efc3e7da7bc54e77c5f668162fe6cfa8b39f5b3f5ae",
+      "department": "Facilities",
+      "document_id": "student-facilities-001",
+      "effective_date": "2026-01-01",
+      "review_date": "2027-12-31",
+      "source": "synthetic://student/facilities",
+      "source_version": "2026.11"
+    },
+    {
+      "access_level": "student",
+      "approval_status": "approved",
+      "audience": "student",
+      "content_hash": "9a8c2ac1c6c232084fac5399f765c066fc42c3257c53a5da66f66baeb846a7b5",
+      "department": "Finance",
+      "document_id": "student-finance-001",
+      "effective_date": "2026-01-01",
+      "review_date": "2027-12-31",
+      "source": "synthetic://student/finance",
+      "source_version": "2026.11"
+    },
+    {
+      "access_level": "student",
+      "approval_status": "approved",
+      "audience": "student",
+      "content_hash": "f183b8eb24ac8878dbcf88d3912ee2a9cad2f4f2bab1691b35ebc251a8069cb8",
+      "department": "IT",
+      "document_id": "student-it-001",
+      "effective_date": "2026-01-01",
+      "review_date": "2027-12-31",
+      "source": "synthetic://student/it",
+      "source_version": "2026.11"
+    },
+    {
+      "access_level": "student",
+      "approval_status": "approved",
+      "audience": "student",
+      "content_hash": "c55f56fb5aeaf707ad083ce37093faa8e67161e291d0418f39de71c418075b9f",
+      "department": "Registry",
+      "document_id": "student-registry-001",
+      "effective_date": "2026-01-01",
+      "review_date": "2027-12-31",
+      "source": "synthetic://student/registry",
+      "source_version": "2026.11"
+    }
+  ],
+  "dvc_dataset_hash": "92d7d21f422358846a17401209fe952f.dir",
+  "embedding": {
+    "dimension": 384,
+    "model_id": "sentence-transformers/all-MiniLM-L6-v2",
+    "profile": "mini_lm",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41"
+  },
+  "environment_digest": "uv-lock:24431f5806f40828f1353655c007e0ae06408137d7b9d23adc11582e02ffdf20",
+  "evaluation_dataset_version": "1fc946b37b772f9611a63b7adb406a4e5a48192a3bad436a77192ad503ef911f",
+  "experiment_id": "3",
+  "git_commit": "37c92b9e1dcf53a52554422716c222c747d4ed33",
+  "git_dirty": true,
+  "index_backend": "InMemoryRAGRepository",
+  "metaflow_run_id": "1795513915095095",
+  "metrics": {
+    "answer_groundedness": 1.0,
+    "citation_correctness": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "recall_at_k": 1.0,
+    "retrieval_latency_ms": 792.493575392291,
+    "unauthorized_cross_audience_rate": 0.0
+  },
+  "mlflow_run_id": "97b1389c83994ac0b5b0fd32a714926a",
+  "promotion_gate": {
+    "failures": [],
+    "passed": true
+  },
+  "random_seed": 4686064,
+  "release_id": "ae122094e87aa5d47549352f",
+  "retrieval": {
+    "candidate_k": 10,
+    "mode": "hybrid",
+    "rerank": false,
+    "reranker_model_id": null,
+    "reranker_revision": null,
+    "rrf_k": 60,
+    "top_k": 5
+  },
+  "status": "candidate"
+}

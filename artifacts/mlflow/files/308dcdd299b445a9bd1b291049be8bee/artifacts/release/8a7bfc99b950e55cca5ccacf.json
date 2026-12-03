@@ -1,0 +1,113 @@
+{
+  "audience": "staff",
+  "chunk_count": 17,
+  "chunking": {
+    "method": "recursive",
+    "overlap": 20,
+    "size": 120
+  },
+  "configuration": "configs/rag/staff.toml",
+  "document_count": 5,
+  "documents": [
+    {
+      "access_level": "staff",
+      "approval_status": "approved",
+      "audience": "staff",
+      "content_hash": "498b327ba7ab0cb1b5588ea382dc020e76f91008b6f123c8ae795a66112cdd52",
+      "department": "Facilities",
+      "document_id": "staff-facilities-001",
+      "effective_date": "2026-01-01",
+      "review_date": "2027-12-31",
+      "source": "synthetic://staff/facilities",
+      "source_version": "2026.11"
+    },
+    {
+      "access_level": "staff",
+      "approval_status": "approved",
+      "audience": "staff",
+      "content_hash": "107918c41d38ce54f71a3979bfb8d625241773c8ca38517418ba160c3a48d4f6",
+      "department": "Finance",
+      "document_id": "staff-finance-001",
+      "effective_date": "2026-01-01",
+      "review_date": "2027-12-31",
+      "source": "synthetic://staff/finance",
+      "source_version": "2026.11"
+    },
+    {
+      "access_level": "staff",
+      "approval_status": "approved",
+      "audience": "staff",
+      "content_hash": "e539e494e4d0f2533c1141dc48d5d01994d5940ab96d97905dd876d0594273f8",
+      "department": "HR",
+      "document_id": "staff-hr-001",
+      "effective_date": "2026-01-01",
+      "review_date": "2027-12-31",
+      "source": "synthetic://staff/hr",
+      "source_version": "2026.12"
+    },
+    {
+      "access_level": "staff",
+      "approval_status": "approved",
+      "audience": "staff",
+      "content_hash": "b0df674ab28b1e539ff9a6e36ff3d8d68b330b044a1afc8d1f84053221b29d79",
+      "department": "IT",
+      "document_id": "staff-it-001",
+      "effective_date": "2026-01-01",
+      "review_date": "2027-12-31",
+      "source": "synthetic://staff/it",
+      "source_version": "2026.12"
+    },
+    {
+      "access_level": "staff",
+      "approval_status": "approved",
+      "audience": "staff",
+      "content_hash": "267d1be39878e57f35febadac8c94fc6fbe7b6e60fd0fc013fbfc0eeaa858814",
+      "department": "Registry",
+      "document_id": "staff-registry-001",
+      "effective_date": "2026-01-01",
+      "review_date": "2027-12-31",
+      "source": "synthetic://staff/registry",
+      "source_version": "2026.11"
+    }
+  ],
+  "dvc_dataset_hash": "746ed2e89787e82cc84062ff108b2e5e.dir",
+  "embedding": {
+    "dimension": 384,
+    "model_id": "sentence-transformers/all-MiniLM-L6-v2",
+    "profile": "mini_lm",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41"
+  },
+  "environment_digest": "uv-lock:f80e58785092ede4731d73a1884cb2bd3b3430e8f5ea420b5198c326032a1704",
+  "evaluation_dataset_version": "1d04b5801aa310f506ae8e6bddabfd3dbec7b49344eb00d7c54237dd334dbd26",
+  "experiment_id": "4",
+  "git_commit": "67328b67e99252e569ee6f2d8fcec7bb9d19dfa9",
+  "git_dirty": true,
+  "index_backend": "InMemoryRAGRepository",
+  "metaflow_run_id": "1796293157902297",
+  "metrics": {
+    "answer_groundedness": 0.9,
+    "citation_correctness": 1.0,
+    "mrr": 1.0,
+    "ndcg": 2.2321684466847813,
+    "recall_at_k": 1.0,
+    "retrieval_latency_ms": 317.3935999016976,
+    "unauthorized_cross_audience_rate": 0.0
+  },
+  "mlflow_run_id": "308dcdd299b445a9bd1b291049be8bee",
+  "promotion_gate": {
+    "failures": [],
+    "passed": true
+  },
+  "random_seed": 4686065,
+  "release_id": "8a7bfc99b950e55cca5ccacf",
+  "retrieval": {
+    "candidate_k": 10,
+    "mode": "hybrid",
+    "rerank": false,
+    "reranker_model_id": null,
+    "reranker_revision": null,
+    "rrf_k": 60,
+    "top_k": 5
+  },
+  "status": "candidate"
+}

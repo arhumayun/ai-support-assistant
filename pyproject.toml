@@ -1,0 +1,92 @@
+[project]
+name = "aisupport"
+version = "0.1.0"
+description = "Reproducible AI support assistant for UOWD"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "beautifulsoup4>=4.15.0",
+    "boto3>=1.44.10",
+    "dvc>=3.67.1",
+    "fastapi>=0.165.0",
+    "langgraph>=1.2.24",
+    "lxml>=6.1.3",
+    "metaflow>=2.19.41",
+    "mlflow>=3.18.0",
+    "ollama>=0.6.3",
+    "pandas>=3.1.1",
+    "pgvector>=0.5.1",
+    "prometheus-client>=0.26.0",
+    "psycopg[binary]>=3.3.9",
+    "pydantic>=2.14.4",
+    "pypdf>=7.1.1",
+    "python-docx>=1.2.0",
+    "pyyaml>=6.0.4",
+    "scikit-learn>=1.9.1",
+    "sentence-transformers>=6.3.0",
+    "streamlit>=1.67.0",
+    "torch>=2.15.0",
+    "uvicorn>=0.54.0",
+]
+
+[project.scripts]
+ai-support = "ai_support.cli:main"
+
+[dependency-groups]
+dev = [
+    "httpx2>=2.16.2",
+    "locust>=2.47.0",
+    "pytest>=9.2.0",
+    "pytest-cov>=7.1.0",
+    "ruff>=0.17.6",
+]
+
+[build-system]
+requires = ["uv_build>=0.11.0,<0.12.0"]
+build-backend = "uv_build"
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.build-backend]
+module-name = "ai_support"
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+
+[tool.pytest.ini_options]
+addopts = [
+    "--strict-config",
+    "--strict-markers",
+    "--cov=ai_support",
+    "--cov-report=term-missing",
+    "--cov-fail-under=90",
+]
+pythonpath = ["src"]
+testpaths = ["tests"]
+markers = [
+    "ollama_integration: opt-in test requiring a running Ollama server and installed model",
+]
+
+[tool.coverage.run]
+branch = true
+source = ["ai_support"]
+omit = [
+    "src/ai_support/cli.py",
+    "src/ai_support/pipelines/*_flow.py",
+    "src/ai_support/rag/service.py",
+    "src/ai_support/ui/app.py",
+]
+
+[tool.ruff]
+line-length = 100
+src = ["src", "tests"]
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["B", "E", "F", "I", "SIM", "UP"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S101"]

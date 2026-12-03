@@ -1,0 +1,63 @@
+{
+  "cases": [
+    {
+      "citations": [
+        "synthetic://staff/registry#dc0b5568a2b9a9dddded7144272e950d"
+      ],
+      "question_id": "staff-registry-q1",
+      "recall": 1.0,
+      "retrieved_document_ids": [
+        "staff-registry-001"
+      ]
+    },
+    {
+      "citations": [
+        "synthetic://staff/finance#bfe7730a37a54e7ceeff2035d2f9e100"
+      ],
+      "question_id": "staff-finance-q1",
+      "recall": 1.0,
+      "retrieved_document_ids": [
+        "staff-finance-001"
+      ]
+    },
+    {
+      "citations": [
+        "synthetic://staff/it#511c9d1d213a23a29efc35e56d1757bd"
+      ],
+      "question_id": "staff-it-q1",
+      "recall": 1.0,
+      "retrieved_document_ids": [
+        "staff-it-001"
+      ]
+    },
+    {
+      "citations": [
+        "synthetic://staff/facilities#7a8484e15c5747dc93a632f37c53de43"
+      ],
+      "question_id": "staff-facilities-q1",
+      "recall": 1.0,
+      "retrieved_document_ids": [
+        "staff-facilities-001"
+      ]
+    },
+    {
+      "citations": [
+        "synthetic://staff/hr#79a4e9a317c4ea08520aba6818240558"
+      ],
+      "question_id": "staff-hr-q1",
+      "recall": 1.0,
+      "retrieved_document_ids": [
+        "staff-hr-001"
+      ]
+    }
+  ],
+  "metrics": {
+    "answer_groundedness": 1.0,
+    "citation_correctness": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "recall_at_k": 1.0,
+    "retrieval_latency_ms": 366.0452333977446,
+    "unauthorized_cross_audience_rate": 0.0
+  }
+}

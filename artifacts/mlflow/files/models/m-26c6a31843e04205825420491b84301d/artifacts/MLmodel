@@ -1,0 +1,40 @@
+artifact_path: file:///Users/admin/Documents/code/AISupport/artifacts/mlflow/files/models/m-26c6a31843e04205825420491b84301d/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.12.13
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.9.1
+    skops_trusted_types:
+    - ai_support.router.preprocessing.TicketTextTransformer
+is_signature_from_type_hint: false
+metadata:
+  audience: student
+  dvc_dataset_hash: cad57fa7d7afd1f981fc6faf0593bdd7
+  evaluation_dataset_version: 167ee67a3e5cb133825ea5a7a9711b283f3510cd34af37b8e8cdb6478e1e502d
+mlflow_version: 3.18.0
+model_id: m-26c6a31843e04205825420491b84301d
+model_size_bytes: 1176877
+model_uuid: m-26c6a31843e04205825420491b84301d
+prompts: null
+run_id: 5de918fc7b764abfbb4b9f62832255eb
+saved_input_example_info:
+  artifact_path: input_example.json
+  pandas_orient: split
+  serving_input_path: serving_input_example.json
+  type: dataframe
+signature:
+  inputs: '[{"type": "string", "name": "ticket_subject", "required": true}, {"type":
+    "string", "name": "ticket_description", "required": true}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "str", "shape": [-1]}}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-11-24 09:28:52.878624'

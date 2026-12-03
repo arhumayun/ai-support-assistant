@@ -1,0 +1,40 @@
+2026-12-01T19:34:38Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 152%/60%   1         3         1          17m
+NAME                              CPU(cores)   MEMORY(bytes)   
+ai-support-api-85bbd5f746-5n4fk   381m         539Mi           
+NAME                              READY   STATUS              RESTARTS   AGE    IP            NODE                    NOMINATED NODE   READINESS GATES
+ai-support-api-85bbd5f746-2x4d5   0/1     ContainerCreating   0          0s     <none>        uowd-ai-control-plane   <none>           <none>
+ai-support-api-85bbd5f746-5n4fk   1/1     Running             0          102s   10.244.0.12   uowd-ai-control-plane   <none>           <none>
+ai-support-api-85bbd5f746-xxr56   0/1     ContainerCreating   0          0s     <none>        uowd-ai-control-plane   <none>           <none>
+2026-12-01T19:34:54Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 152%/60%   1         3         3          17m
+NAME                              CPU(cores)   MEMORY(bytes)   
+ai-support-api-85bbd5f746-5n4fk   274m         540Mi           
+NAME                              READY   STATUS    RESTARTS   AGE    IP            NODE                    NOMINATED NODE   READINESS GATES
+ai-support-api-85bbd5f746-2x4d5   1/1     Running   0          16s    10.244.0.13   uowd-ai-control-plane   <none>           <none>
+ai-support-api-85bbd5f746-5n4fk   1/1     Running   0          118s   10.244.0.12   uowd-ai-control-plane   <none>           <none>
+ai-support-api-85bbd5f746-xxr56   1/1     Running   0          16s    10.244.0.14   uowd-ai-control-plane   <none>           <none>
+2026-12-01T19:35:09Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 109%/60%   1         3         3          17m
+NAME                              CPU(cores)   MEMORY(bytes)   
+ai-support-api-85bbd5f746-2x4d5   466m         376Mi           
+ai-support-api-85bbd5f746-5n4fk   391m         540Mi           
+ai-support-api-85bbd5f746-xxr56   213m         390Mi           
+NAME                              READY   STATUS    RESTARTS   AGE     IP            NODE                    NOMINATED NODE   READINESS GATES
+ai-support-api-85bbd5f746-2x4d5   1/1     Running   0          31s     10.244.0.13   uowd-ai-control-plane   <none>           <none>
+ai-support-api-85bbd5f746-5n4fk   1/1     Running   0          2m13s   10.244.0.12   uowd-ai-control-plane   <none>           <none>
+ai-support-api-85bbd5f746-xxr56   1/1     Running   0          31s     10.244.0.14   uowd-ai-control-plane   <none>           <none>
+2026-12-01T19:35:24Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 120%/60%   1         3         3          18m
+NAME                              CPU(cores)   MEMORY(bytes)   
+ai-support-api-85bbd5f746-2x4d5   77m          373Mi           
+ai-support-api-85bbd5f746-5n4fk   469m         553Mi           
+ai-support-api-85bbd5f746-xxr56   134m         388Mi           
+NAME                              READY   STATUS    RESTARTS   AGE     IP            NODE                    NOMINATED NODE   READINESS GATES
+ai-support-api-85bbd5f746-2x4d5   1/1     Running   0          47s     10.244.0.13   uowd-ai-control-plane   <none>           <none>
+ai-support-api-85bbd5f746-5n4fk   1/1     Running   0          2m29s   10.244.0.12   uowd-ai-control-plane   <none>           <none>
+ai-support-api-85bbd5f746-xxr56   1/1     Running   0          47s     10.244.0.14   uowd-ai-control-plane   <none>           <none>

@@ -1,0 +1,136 @@
+ticket_id,audience,created_date,ticket_subject,ticket_description,department,intent,final_resolving_department,status
+STF-IT-00001,staff,2025-01-01T02:31:06Z,Slow computer,My office computer is very slow and storage is almost full. This started today. Reference 3956.,Registry,general_information,IT,resolved
+STF-IT-00002,staff,2025-01-03T06:17:55Z,Password expired,My staff password has expired and I cannot sign in to Microsoft 365. The error message is attached. Reference 6729.,IT,access_issue,IT,closed
+STF-IT-00003,staff,2025-01-06T15:26:07Z,Leave balance,My annual leave balance appears incorrect in the staff system. The error message is attached. Reference 5984.,HR,employment_query,HR,resolved
+STF-IT-00004,staff,2025-01-09T11:46:49Z,Expense claim,My approved staff expense claim has not been reimbursed. This started today. Reference 6496.,Finance,payment_query,Finance,closed
+STF-IT-00005,staff,2025-01-11T01:09:44Z,Reset staff password,I forgot my staff password and the UOWD password reset did not work. The error message is attached. Reference 1225.,IT,general_information,IT,resolved
+STF-IT-00006,staff,2025-01-14T10:48:55Z,Moodle or SOLS access,I cannot open Moodle and SOLS applications with my staff login. Please advise. Reference 4100.,IT,access_issue,IT,closed
+STF-IT-00007,staff,2025-01-17T02:33:15Z,Budget code,Please confirm the finance budget code for this purchase. This started today. Reference 3931.,Facilities,payment_query,Finance,closed
+STF-IT-00008,staff,2025-01-19T10:00:36Z,Class list,The current student class list is missing enrolled students. Please advise. Reference 8459.,Registry,access_issue,Registry,closed
+STF-IT-00009,staff,2025-01-22T04:30:35Z,Class list,The current student class list is missing enrolled students. The error message is attached. Reference 7960.,Registry,access_issue,Registry,closed
+STF-IT-00010,staff,2025-01-25T03:35:03Z,Office maintenance,The air conditioning in the staff office needs maintenance. This started today. Reference 2365.,Facilities,facilities_request,Facilities,closed
+STF-IT-00011,staff,2025-01-28T06:55:41Z,Student record,An authorised student record needs a registry correction. This started today. Reference 9192.,Registry,general_information,Registry,resolved
+STF-IT-00012,staff,2025-01-30T16:33:06Z,IT request status,How can I check the status of my IT support request in ServiceNow. The error message is attached. Reference 2311.,IT,general_information,IT,closed
+STF-IT-00013,staff,2025-02-02T23:45:38Z,IT service outage,The service is unavailable for many staff members since this morning. This started today. Reference 2386.,IT,general_information,IT,closed
+STF-IT-00014,staff,2025-02-05T13:20:43Z,Raise IT request,How do I raise an IT support request for my laptop. This started today. Reference 4269.,IT,general_information,IT,closed
+STF-IT-00015,staff,2025-02-07T15:58:28Z,Shared mailbox missing,A shared mailbox is missing from Outlook and I need permissions checked. Please advise. Reference 3183.,IT,access_issue,IT,closed
+STF-IT-00016,staff,2025-02-10T16:49:07Z,Office printer,I cannot print from my office computer to the department printer. Please advise. Reference 2705.,IT,access_issue,IT,resolved
+STF-IT-00017,staff,2025-02-13T06:57:39Z,Login fails with correct password,"My password is correct but sign in fails, MFA keeps asking. This started today. Reference 2814.",IT,general_information,IT,closed
+STF-IT-00018,staff,2025-02-15T02:53:58Z,Room setup,I need the event room furniture setup changed. Please advise. Reference 8149.,Finance,facilities_request,Facilities,closed
+STF-IT-00019,staff,2025-02-18T13:59:31Z,Software installation,"Please install new software on my computer, I have a business requirement. This started today. Reference 1710.",IT,general_information,IT,closed
+STF-IT-00020,staff,2025-02-21T06:23:07Z,Leave balance,My annual leave balance appears incorrect in the staff system. This started today. Reference 2627.,HR,employment_query,HR,closed
+STF-IT-00021,staff,2025-02-24T17:29:52Z,Timetable change,I need a teaching timetable room change reviewed. This started today. Reference 9948.,Registry,schedule_query,Registry,resolved
+STF-IT-00022,staff,2025-02-26T23:04:18Z,Shared mailbox Change redirects to web,Selecting Change on the shared mailbox opens Outlook on the web. The error message is attached. Reference 7481.,IT,general_information,IT,resolved
+STF-IT-00023,staff,2025-03-01T00:27:56Z,IT service outage,The service is unavailable for many staff members since this morning. The error message is attached. Reference 6904.,IT,general_information,IT,closed
+STF-IT-00024,staff,2025-03-04T08:25:57Z,Access card,My staff card does not open the assigned teaching room. This started today. Reference 1281.,Facilities,access_issue,Facilities,closed
+STF-IT-00025,staff,2025-03-06T09:16:28Z,Student record,An authorised student record needs a registry correction. Please advise. Reference 9886.,Registry,general_information,Registry,resolved
+STF-IT-00026,staff,2025-03-09T00:33:34Z,MFA notifications missing,Microsoft Authenticator is not sending verification notifications. This started today. Reference 5593.,IT,access_issue,IT,closed
+STF-IT-00027,staff,2025-03-12T03:25:31Z,SharePoint access,I cannot open SharePoint or MyUOWD after signing in to Microsoft 365. Please advise. Reference 5168.,IT,access_issue,IT,closed
+STF-IT-00028,staff,2025-03-15T15:00:59Z,MFA notifications missing,Microsoft Authenticator is not sending verification notifications. The error message is attached. Reference 8428.,IT,access_issue,IT,resolved
+STF-IT-00029,staff,2025-03-17T21:47:56Z,ServiceNow login,I cannot log in to ServiceNow with my university credentials. Please advise. Reference 5525.,IT,access_issue,IT,closed
+STF-IT-00030,staff,2025-03-20T19:27:22Z,Grade submission,I cannot submit final grades for my assigned class. Please advise. Reference 5891.,Registry,access_issue,Registry,resolved
+STF-IT-00031,staff,2025-03-23T10:47:44Z,Teams sign in,Microsoft Teams will not let me sign in to my account. Please advise. Reference 7662.,IT,general_information,IT,resolved
+STF-IT-00032,staff,2025-03-25T13:30:05Z,Staff account locked,My UOW username is locked and I have a screenshot of the error. Please advise. Reference 2480.,IT,access_issue,IT,resolved
+STF-IT-00033,staff,2025-03-28T15:00:08Z,Timetable change,I need a teaching timetable room change reviewed. Please advise. Reference 5586.,Registry,schedule_query,Registry,closed
+STF-IT-00034,staff,2025-03-31T05:50:48Z,Password expired,My staff password has expired and I cannot sign in to Microsoft 365. This started today. Reference 8232.,IT,access_issue,IT,closed
+STF-IT-00035,staff,2025-04-02T10:16:12Z,JotForm passkey error,JotForm shows a single sign-on passkey error when I log in. The error message is attached. Reference 8393.,IT,general_information,IT,resolved
+STF-IT-00036,staff,2025-04-05T08:22:55Z,Staff Wi-Fi connect,How do I connect to the UOWD staff Wi-Fi with my network credentials. The error message is attached. Reference 8280.,IT,general_information,IT,closed
+STF-IT-00037,staff,2025-04-08T11:23:32Z,Contract query,I need clarification about a term in my employment contract. Please advise. Reference 9702.,HR,employment_query,HR,closed
+STF-IT-00038,staff,2025-04-11T21:11:59Z,IT service outage,The service is unavailable for many staff members since this morning. Please advise. Reference 3459.,IT,general_information,IT,resolved
+STF-IT-00039,staff,2025-04-13T18:54:46Z,Computer network connection,My office computer cannot connect to the university network. This started today. Reference 6978.,IT,access_issue,IT,resolved
+STF-IT-00040,staff,2025-04-16T23:09:03Z,New application access,I need access to a new university application for my department. The error message is attached. Reference 1065.,IT,general_information,IT,resolved
+STF-IT-00041,staff,2025-04-19T10:59:21Z,Shared mailbox missing,A shared mailbox is missing from Outlook and I need permissions checked. The error message is attached. Reference 3708.,IT,access_issue,IT,resolved
+STF-IT-00042,staff,2025-04-21T09:04:23Z,Supplier invoice,I need help processing a supplier invoice for payment. This started today. Reference 8072.,Finance,payment_query,Finance,closed
+STF-IT-00043,staff,2025-04-24T13:53:13Z,Reset staff password,I forgot my staff password and the UOWD password reset did not work. This started today. Reference 5443.,IT,general_information,IT,closed
+STF-IT-00044,staff,2025-04-27T14:07:58Z,Benefits question,Please explain eligibility for the listed staff benefit. Please advise. Reference 2933.,HR,employment_query,HR,resolved
+STF-IT-00045,staff,2025-04-29T09:58:22Z,Raise IT request,How do I raise an IT support request for my laptop. The error message is attached. Reference 4280.,IT,general_information,IT,closed
+STF-IT-00046,staff,2025-05-02T16:11:34Z,Benefits question,Please explain eligibility for the listed staff benefit. This started today. Reference 4734.,HR,employment_query,HR,resolved
+STF-IT-00047,staff,2025-05-05T12:40:59Z,Software installation,"Please install new software on my computer, I have a business requirement. Please advise. Reference 7679.",IT,general_information,IT,resolved
+STF-IT-00048,staff,2025-05-08T12:39:57Z,Purchase approval,A department purchase request needs finance review. This started today. Reference 9218.,Finance,payment_query,Finance,closed
+STF-IT-00049,staff,2025-05-10T02:01:36Z,Wi-Fi not connecting,The university Wi-Fi rejects my staff credentials on my laptop. Please advise. Reference 2155.,IT,access_issue,IT,resolved
+STF-IT-00050,staff,2025-05-13T01:58:19Z,ServiceNow login,I cannot log in to ServiceNow with my university credentials. The error message is attached. Reference 5121.,IT,access_issue,IT,closed
+STF-IT-00051,staff,2025-05-16T00:23:32Z,Staff account locked,My UOW username is locked and I have a screenshot of the error. This started today. Reference 7762.,IT,access_issue,IT,closed
+STF-IT-00052,staff,2025-05-18T13:22:11Z,Authenticator lost,I lost access to Microsoft Authenticator and need my MFA reset. This started today. Reference 9543.,IT,general_information,IT,closed
+STF-IT-00053,staff,2025-05-21T09:54:05Z,Authenticator lost,I lost access to Microsoft Authenticator and need my MFA reset. Please advise. Reference 3856.,IT,general_information,IT,closed
+STF-IT-00054,staff,2025-05-24T20:29:47Z,MFA new phone,I changed my mobile phone and need to re-register MFA. Please advise. Reference 7663.,IT,general_information,IT,closed
+STF-IT-00055,staff,2025-05-27T14:56:13Z,Login fails with correct password,"My password is correct but sign in fails, MFA keeps asking. The error message is attached. Reference 4807.",IT,general_information,IT,resolved
+STF-IT-00056,staff,2025-05-29T12:40:01Z,Office maintenance,The air conditioning in the staff office needs maintenance. The error message is attached. Reference 8841.,Facilities,facilities_request,Facilities,closed
+STF-IT-00057,staff,2025-06-01T07:10:57Z,Outlook access,I cannot open my staff email in Outlook or Outlook Web. The error message is attached. Reference 7672.,IT,access_issue,IT,closed
+STF-IT-00058,staff,2025-06-04T11:14:07Z,Apps fail over Wi-Fi,Wi-Fi is connected but university applications cannot be reached. The error message is attached. Reference 4307.,IT,access_issue,IT,closed
+STF-IT-00059,staff,2025-06-06T02:13:39Z,Outlook not sending,Outlook is not sending or receiving email on my office computer. The error message is attached. Reference 2062.,IT,general_information,IT,resolved
+STF-IT-00060,staff,2025-06-09T20:27:13Z,Room setup,I need the event room furniture setup changed. The error message is attached. Reference 8634.,Facilities,facilities_request,Facilities,resolved
+STF-IT-00061,staff,2025-06-12T03:32:03Z,Access card,My staff card does not open the assigned teaching room. The error message is attached. Reference 4859.,Facilities,access_issue,Facilities,resolved
+STF-IT-00062,staff,2025-06-14T17:02:32Z,IT request status,How can I check the status of my IT support request in ServiceNow. Please advise. Reference 7647.,IT,general_information,IT,resolved
+STF-IT-00063,staff,2025-06-17T04:42:04Z,Outlook access,I cannot open my staff email in Outlook or Outlook Web. This started today. Reference 1387.,IT,access_issue,IT,resolved
+STF-IT-00064,staff,2025-06-20T03:58:45Z,Expense claim,My approved staff expense claim has not been reimbursed. The error message is attached. Reference 1305.,Finance,payment_query,Finance,closed
+STF-IT-00065,staff,2025-06-23T07:34:36Z,MFA notifications missing,Microsoft Authenticator is not sending verification notifications. Please advise. Reference 7131.,IT,access_issue,IT,resolved
+STF-IT-00066,staff,2025-06-25T08:45:56Z,Class list,The current student class list is missing enrolled students. This started today. Reference 3525.,Registry,access_issue,Registry,resolved
+STF-IT-00067,staff,2025-06-28T05:24:09Z,JotForm passkey error,JotForm shows a single sign-on passkey error when I log in. This started today. Reference 4569.,IT,general_information,IT,resolved
+STF-IT-00068,staff,2025-07-01T01:01:38Z,SharePoint access,I cannot open SharePoint or MyUOWD after signing in to Microsoft 365. The error message is attached. Reference 9842.,IT,access_issue,IT,closed
+STF-IT-00069,staff,2025-07-03T03:32:24Z,Wi-Fi not connecting,The university Wi-Fi rejects my staff credentials on my laptop. This started today. Reference 8451.,IT,access_issue,IT,resolved
+STF-IT-00070,staff,2025-07-06T14:03:18Z,Outlook not sending,Outlook is not sending or receiving email on my office computer. This started today. Reference 5556.,IT,general_information,IT,resolved
+STF-IT-00071,staff,2025-07-09T05:41:01Z,SharePoint access,I cannot open SharePoint or MyUOWD after signing in to Microsoft 365. This started today. Reference 7165.,IT,access_issue,IT,resolved
+STF-IT-00072,staff,2025-07-11T00:30:50Z,Cleaning request,A shared staff area requires an additional cleaning visit. Please advise. Reference 7728.,Facilities,facilities_request,Facilities,closed
+STF-IT-00073,staff,2025-07-14T20:31:54Z,Office maintenance,The air conditioning in the staff office needs maintenance. Please advise. Reference 5537.,Facilities,facilities_request,Facilities,closed
+STF-IT-00074,staff,2025-07-17T03:36:39Z,Budget code,Please confirm the finance budget code for this purchase. Please advise. Reference 5236.,Finance,payment_query,Finance,resolved
+STF-IT-00075,staff,2025-07-20T04:08:59Z,Teams sign in,Microsoft Teams will not let me sign in to my account. The error message is attached. Reference 5106.,IT,general_information,IT,resolved
+STF-IT-00076,staff,2025-07-22T05:35:11Z,Budget code,Please confirm the finance budget code for this purchase. The error message is attached. Reference 1414.,Finance,payment_query,Finance,resolved
+STF-IT-00077,staff,2025-07-25T06:59:37Z,Outlook access,I cannot open my staff email in Outlook or Outlook Web. Please advise. Reference 9873.,IT,access_issue,IT,closed
+STF-IT-00078,staff,2025-07-28T19:02:53Z,Access card,My staff card does not open the assigned teaching room. Please advise. Reference 6076.,Facilities,access_issue,Facilities,resolved
+STF-IT-00079,staff,2025-07-30T17:40:56Z,Expense claim,My approved staff expense claim has not been reimbursed. Please advise. Reference 2495.,Finance,payment_query,Finance,resolved
+STF-IT-00080,staff,2025-08-02T20:37:06Z,Raise IT request,How do I raise an IT support request for my laptop. Please advise. Reference 4674.,IT,general_information,IT,resolved
+STF-IT-00081,staff,2025-08-05T09:25:52Z,Training record,My completed mandatory training is missing from my HR record. The error message is attached. Reference 7859.,HR,access_issue,HR,closed
+STF-IT-00082,staff,2025-08-08T15:46:07Z,Slow computer,My office computer is very slow and storage is almost full. Please advise. Reference 2817.,IT,general_information,IT,closed
+STF-IT-00083,staff,2025-08-10T14:25:57Z,Moodle or SOLS access,I cannot open Moodle and SOLS applications with my staff login. The error message is attached. Reference 3371.,IT,access_issue,IT,resolved
+STF-IT-00084,staff,2025-08-13T11:06:54Z,Timetable change,I need a teaching timetable room change reviewed. The error message is attached. Reference 7786.,Registry,schedule_query,Registry,closed
+STF-IT-00085,staff,2025-08-16T06:12:37Z,ServiceNow login,I cannot log in to ServiceNow with my university credentials. This started today. Reference 4171.,IT,access_issue,IT,resolved
+STF-IT-00086,staff,2025-08-18T07:10:19Z,Contract query,I need clarification about a term in my employment contract. This started today. Reference 6984.,HR,employment_query,HR,resolved
+STF-IT-00087,staff,2025-08-21T08:21:04Z,Software installation,"Please install new software on my computer, I have a business requirement. The error message is attached. Reference 2310.",IT,general_information,IT,closed
+STF-IT-00088,staff,2025-08-24T17:06:02Z,Student record,An authorised student record needs a registry correction. The error message is attached. Reference 9322.,Registry,general_information,Registry,closed
+STF-IT-00089,staff,2025-08-26T04:01:51Z,Teams sign in,Microsoft Teams will not let me sign in to my account. This started today. Reference 2434.,IT,general_information,IT,resolved
+STF-IT-00090,staff,2025-08-29T15:14:22Z,Apps fail over Wi-Fi,Wi-Fi is connected but university applications cannot be reached. This started today. Reference 9021.,IT,access_issue,IT,resolved
+STF-IT-00091,staff,2025-09-01T00:18:08Z,ServiceNow assignment group,The ServiceNow assignment group is not visible to me. Please advise. Reference 8627.,IT,general_information,IT,resolved
+STF-IT-00092,staff,2025-09-04T22:44:06Z,Password expired,My staff password has expired and I cannot sign in to Microsoft 365. Please advise. Reference 6605.,IT,access_issue,IT,resolved
+STF-IT-00093,staff,2025-09-06T21:12:52Z,Shared mailbox Change redirects to web,Selecting Change on the shared mailbox opens Outlook on the web. This started today. Reference 9716.,IT,general_information,IT,closed
+STF-IT-00094,staff,2025-09-09T01:30:17Z,Adobe Sign access,I cannot access Adobe Sign with my university account. Please advise. Reference 5709.,IT,access_issue,IT,closed
+STF-IT-00095,staff,2025-09-12T13:11:01Z,Leave balance,My annual leave balance appears incorrect in the staff system. Please advise. Reference 2074.,HR,employment_query,HR,closed
+STF-IT-00096,staff,2025-09-14T21:14:38Z,Room setup,I need the event room furniture setup changed. This started today. Reference 4270.,Facilities,facilities_request,Facilities,closed
+STF-IT-00097,staff,2025-09-17T17:57:15Z,Grade submission,I cannot submit final grades for my assigned class. The error message is attached. Reference 3372.,Registry,access_issue,Registry,closed
+STF-IT-00098,staff,2025-09-20T07:27:36Z,JotForm passkey error,JotForm shows a single sign-on passkey error when I log in. Please advise. Reference 5766.,IT,general_information,IT,closed
+STF-IT-00099,staff,2025-09-22T20:34:10Z,Purchase approval,A department purchase request needs finance review. Please advise. Reference 2240.,Finance,payment_query,Finance,resolved
+STF-IT-00100,staff,2025-09-25T02:49:13Z,MFA new phone,I changed my mobile phone and need to re-register MFA. This started today. Reference 7509.,IT,general_information,IT,resolved
+STF-IT-00101,staff,2025-09-28T11:11:37Z,Authenticator lost,I lost access to Microsoft Authenticator and need my MFA reset. The error message is attached. Reference 6079.,HR,general_information,IT,closed
+STF-IT-00102,staff,2025-10-01T07:06:35Z,Contract query,I need clarification about a term in my employment contract. The error message is attached. Reference 4645.,HR,employment_query,HR,closed
+STF-IT-00103,staff,2025-10-03T07:40:30Z,Shared mailbox Change redirects to web,Selecting Change on the shared mailbox opens Outlook on the web. Please advise. Reference 4163.,HR,general_information,IT,closed
+STF-IT-00104,staff,2025-10-06T18:46:58Z,IT request status,How can I check the status of my IT support request in ServiceNow. This started today. Reference 6893.,IT,general_information,IT,closed
+STF-IT-00105,staff,2025-10-09T16:53:05Z,Moodle or SOLS access,I cannot open Moodle and SOLS applications with my staff login. This started today. Reference 8297.,IT,access_issue,IT,resolved
+STF-IT-00106,staff,2025-10-11T12:34:32Z,Computer network connection,My office computer cannot connect to the university network. Please advise. Reference 9582.,Facilities,access_issue,IT,closed
+STF-IT-00107,staff,2025-10-14T10:31:37Z,Reset staff password,I forgot my staff password and the UOWD password reset did not work. Please advise. Reference 4174.,IT,general_information,IT,closed
+STF-IT-00108,staff,2025-10-17T03:35:03Z,ServiceNow assignment group,The ServiceNow assignment group is not visible to me. The error message is attached. Reference 8954.,IT,general_information,IT,resolved
+STF-IT-00109,staff,2025-10-20T00:30:56Z,Shared mailbox missing,A shared mailbox is missing from Outlook and I need permissions checked. This started today. Reference 1560.,IT,access_issue,IT,closed
+STF-IT-00110,staff,2025-10-22T04:09:26Z,Cleaning request,A shared staff area requires an additional cleaning visit. The error message is attached. Reference 2742.,Facilities,facilities_request,Facilities,closed
+STF-IT-00111,staff,2025-10-25T23:13:08Z,ServiceNow assignment group,The ServiceNow assignment group is not visible to me. This started today. Reference 6467.,IT,general_information,IT,resolved
+STF-IT-00112,staff,2025-10-28T01:00:02Z,MFA new phone,I changed my mobile phone and need to re-register MFA. The error message is attached. Reference 5948.,IT,general_information,IT,resolved
+STF-IT-00113,staff,2025-10-30T17:08:58Z,Office printer,I cannot print from my office computer to the department printer. The error message is attached. Reference 1346.,IT,access_issue,IT,closed
+STF-IT-00114,staff,2025-11-02T17:36:08Z,Supplier invoice,I need help processing a supplier invoice for payment. Please advise. Reference 8548.,Finance,payment_query,Finance,closed
+STF-IT-00115,staff,2025-11-05T13:28:30Z,Training record,My completed mandatory training is missing from my HR record. Please advise. Reference 8475.,HR,access_issue,HR,resolved
+STF-IT-00116,staff,2025-11-07T00:02:33Z,Apps fail over Wi-Fi,Wi-Fi is connected but university applications cannot be reached. Please advise. Reference 5906.,IT,access_issue,IT,closed
+STF-IT-00117,staff,2025-11-10T15:17:01Z,Staff Wi-Fi connect,How do I connect to the UOWD staff Wi-Fi with my network credentials. Please advise. Reference 3050.,IT,general_information,IT,resolved
+STF-IT-00118,staff,2025-11-13T18:33:00Z,Grade submission,I cannot submit final grades for my assigned class. This started today. Reference 5760.,Registry,access_issue,Registry,resolved
+STF-IT-00119,staff,2025-11-16T05:46:08Z,Login fails with correct password,"My password is correct but sign in fails, MFA keeps asking. Please advise. Reference 9431.",IT,general_information,IT,closed
+STF-IT-00120,staff,2025-11-18T12:06:48Z,Supplier invoice,I need help processing a supplier invoice for payment. The error message is attached. Reference 2743.,Finance,payment_query,Finance,closed
+STF-IT-00121,staff,2025-11-21T05:11:00Z,Adobe Sign access,I cannot access Adobe Sign with my university account. This started today. Reference 1923.,IT,access_issue,IT,closed
+STF-IT-00122,staff,2025-11-24T17:23:23Z,Training record,My completed mandatory training is missing from my HR record. This started today. Reference 9052.,HR,access_issue,HR,closed
+STF-IT-00123,staff,2025-11-26T08:27:54Z,Wi-Fi not connecting,The university Wi-Fi rejects my staff credentials on my laptop. The error message is attached. Reference 8279.,IT,access_issue,IT,resolved
+STF-IT-00124,staff,2025-11-29T01:03:07Z,New application access,I need access to a new university application for my department. This started today. Reference 4818.,IT,general_information,IT,closed
+STF-IT-00125,staff,2025-12-02T05:21:45Z,Purchase approval,A department purchase request needs finance review. The error message is attached. Reference 9151.,Finance,payment_query,Finance,resolved
+STF-IT-00126,staff,2025-12-04T20:47:20Z,Adobe Sign access,I cannot access Adobe Sign with my university account. The error message is attached. Reference 2214.,IT,access_issue,IT,closed
+STF-IT-00127,staff,2025-12-07T09:26:12Z,Office printer,I cannot print from my office computer to the department printer. This started today. Reference 2512.,IT,access_issue,IT,closed
+STF-IT-00128,staff,2025-12-10T01:46:53Z,Slow computer,My office computer is very slow and storage is almost full. The error message is attached. Reference 9991.,IT,general_information,IT,resolved
+STF-IT-00129,staff,2025-12-13T16:51:45Z,Computer network connection,My office computer cannot connect to the university network. The error message is attached. Reference 3993.,IT,access_issue,IT,closed
+STF-IT-00130,staff,2025-12-15T11:04:53Z,New application access,I need access to a new university application for my department. Please advise. Reference 7291.,IT,general_information,IT,resolved
+STF-IT-00131,staff,2025-12-18T07:50:25Z,Staff Wi-Fi connect,How do I connect to the UOWD staff Wi-Fi with my network credentials. This started today. Reference 6617.,IT,general_information,IT,closed
+STF-IT-00132,staff,2025-12-21T05:27:24Z,Cleaning request,A shared staff area requires an additional cleaning visit. This started today. Reference 5691.,Facilities,facilities_request,Facilities,closed
+STF-IT-00133,staff,2025-12-23T09:55:37Z,Staff account locked,My UOW username is locked and I have a screenshot of the error. The error message is attached. Reference 2520.,IT,access_issue,IT,closed
+STF-IT-00134,staff,2025-12-26T19:48:19Z,Benefits question,Please explain eligibility for the listed staff benefit. The error message is attached. Reference 1534.,HR,employment_query,HR,resolved
+STF-IT-00135,staff,2025-12-29T03:35:32Z,Outlook not sending,Outlook is not sending or receiving email on my office computer. Please advise. Reference 8429.,IT,general_information,IT,resolved

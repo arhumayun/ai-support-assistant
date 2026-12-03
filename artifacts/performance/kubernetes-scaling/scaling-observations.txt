@@ -1,0 +1,892 @@
+2026-12-02T06:58:08Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 142%/60%   1         3         1          6m44s
+NAME                              CPU(cores)   MEMORY(bytes)   
+ai-support-api-5747c55778-qb8v9   363m         586Mi           
+NAME                              READY   STATUS    RESTARTS   AGE     IP           NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-5747c55778-qb8v9   1/1     Running   0          6m44s   10.244.1.5   desktop-worker   <none>           <none>
+2026-12-02T06:58:23Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 145%/60%   1         3         1          6m59s
+NAME                              CPU(cores)   MEMORY(bytes)   
+ai-support-api-5747c55778-qb8v9   279m         566Mi           
+NAME                              READY   STATUS    RESTARTS   AGE     IP           NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-5747c55778-nd765   1/1     Running   0          13s     10.244.1.7   desktop-worker   <none>           <none>
+ai-support-api-5747c55778-qb8v9   1/1     Running   0          6m59s   10.244.1.5   desktop-worker   <none>           <none>
+ai-support-api-5747c55778-s4vtb   1/1     Running   0          13s     10.244.1.6   desktop-worker   <none>           <none>
+2026-12-02T06:58:38Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 111%/60%   1         3         3          7m15s
+NAME                              CPU(cores)   MEMORY(bytes)   
+ai-support-api-5747c55778-nd765   250m         240Mi           
+ai-support-api-5747c55778-qb8v9   391m         583Mi           
+ai-support-api-5747c55778-s4vtb   2m           228Mi           
+NAME                              READY   STATUS    RESTARTS   AGE     IP           NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-5747c55778-nd765   1/1     Running   0          29s     10.244.1.7   desktop-worker   <none>           <none>
+ai-support-api-5747c55778-qb8v9   1/1     Running   0          7m15s   10.244.1.5   desktop-worker   <none>           <none>
+ai-support-api-5747c55778-s4vtb   1/1     Running   0          29s     10.244.1.6   desktop-worker   <none>           <none>
+2026-12-02T06:58:54Z
+NAME             REFERENCE                   TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 78%/60%   1         3         3          7m30s
+NAME                              CPU(cores)   MEMORY(bytes)   
+ai-support-api-5747c55778-nd765   2m           227Mi           
+ai-support-api-5747c55778-qb8v9   358m         587Mi           
+ai-support-api-5747c55778-s4vtb   2m           228Mi           
+NAME                              READY   STATUS    RESTARTS   AGE     IP           NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-5747c55778-nd765   1/1     Running   0          44s     10.244.1.7   desktop-worker   <none>           <none>
+ai-support-api-5747c55778-qb8v9   1/1     Running   0          7m30s   10.244.1.5   desktop-worker   <none>           <none>
+ai-support-api-5747c55778-s4vtb   1/1     Running   0          44s     10.244.1.6   desktop-worker   <none>           <none>
+2026-12-02T07:55:18Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 339%/60%   1         3         1          63m
+NAME                              CPU(cores)   MEMORY(bytes)   
+ai-support-api-5747c55778-qb8v9   849m         722Mi           
+NAME                              READY   STATUS    RESTARTS   AGE   IP           NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-5747c55778-qb8v9   1/1     Running   0          63m   10.244.1.5   desktop-worker   <none>           <none>
+2026-12-02T07:55:33Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 347%/60%   1         3         1          64m
+NAME                              CPU(cores)   MEMORY(bytes)   
+ai-support-api-5747c55778-qb8v9   869m         722Mi           
+NAME                              READY   STATUS    RESTARTS   AGE   IP           NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-5747c55778-hr8ws   0/1     Running   0          4s    10.244.1.9   desktop-worker   <none>           <none>
+ai-support-api-5747c55778-mp2jn   0/1     Running   0          4s    10.244.1.8   desktop-worker   <none>           <none>
+ai-support-api-5747c55778-qb8v9   1/1     Running   0          64m   10.244.1.5   desktop-worker   <none>           <none>
+2026-12-02T07:55:48Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 175%/60%   1         3         3          64m
+NAME                              CPU(cores)   MEMORY(bytes)   
+ai-support-api-5747c55778-qb8v9   438m         720Mi           
+NAME                              READY   STATUS    RESTARTS   AGE   IP           NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-5747c55778-hr8ws   1/1     Running   0          19s   10.244.1.9   desktop-worker   <none>           <none>
+ai-support-api-5747c55778-mp2jn   1/1     Running   0          19s   10.244.1.8   desktop-worker   <none>           <none>
+ai-support-api-5747c55778-qb8v9   1/1     Running   0          64m   10.244.1.5   desktop-worker   <none>           <none>
+2026-12-02T07:56:03Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 273%/60%   1         3         3          64m
+NAME                              CPU(cores)   MEMORY(bytes)   
+ai-support-api-5747c55778-hr8ws   263m         498Mi           
+ai-support-api-5747c55778-mp2jn   346m         393Mi           
+ai-support-api-5747c55778-qb8v9   684m         673Mi           
+NAME                              READY   STATUS    RESTARTS   AGE   IP           NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-5747c55778-hr8ws   1/1     Running   0          35s   10.244.1.9   desktop-worker   <none>           <none>
+ai-support-api-5747c55778-mp2jn   1/1     Running   0          35s   10.244.1.8   desktop-worker   <none>           <none>
+ai-support-api-5747c55778-qb8v9   1/1     Running   0          64m   10.244.1.5   desktop-worker   <none>           <none>
+2026-12-02T07:56:19Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 132%/60%   1         3         3          64m
+NAME                              CPU(cores)   MEMORY(bytes)   
+ai-support-api-5747c55778-hr8ws   180m         500Mi           
+ai-support-api-5747c55778-mp2jn   71m          393Mi           
+ai-support-api-5747c55778-qb8v9   741m         673Mi           
+NAME                              READY   STATUS    RESTARTS   AGE   IP           NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-5747c55778-hr8ws   1/1     Running   0          50s   10.244.1.9   desktop-worker   <none>           <none>
+ai-support-api-5747c55778-mp2jn   1/1     Running   0          50s   10.244.1.8   desktop-worker   <none>           <none>
+ai-support-api-5747c55778-qb8v9   1/1     Running   0          64m   10.244.1.5   desktop-worker   <none>           <none>
+2026-12-02T07:56:34Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 129%/60%   1         3         3          65m
+NAME                              CPU(cores)   MEMORY(bytes)   
+ai-support-api-5747c55778-hr8ws   161m         500Mi           
+ai-support-api-5747c55778-mp2jn   70m          394Mi           
+ai-support-api-5747c55778-qb8v9   741m         673Mi           
+NAME                              READY   STATUS    RESTARTS   AGE   IP           NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-5747c55778-hr8ws   1/1     Running   0          65s   10.244.1.9   desktop-worker   <none>           <none>
+ai-support-api-5747c55778-mp2jn   1/1     Running   0          65s   10.244.1.8   desktop-worker   <none>           <none>
+ai-support-api-5747c55778-qb8v9   1/1     Running   0          65m   10.244.1.5   desktop-worker   <none>           <none>
+2026-12-02T07:56:49Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 127%/60%   1         3         3          65m
+NAME                              CPU(cores)   MEMORY(bytes)   
+ai-support-api-5747c55778-hr8ws   162m         505Mi           
+ai-support-api-5747c55778-mp2jn   64m          395Mi           
+ai-support-api-5747c55778-qb8v9   730m         676Mi           
+NAME                              READY   STATUS    RESTARTS   AGE   IP           NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-5747c55778-hr8ws   1/1     Running   0          80s   10.244.1.9   desktop-worker   <none>           <none>
+ai-support-api-5747c55778-mp2jn   1/1     Running   0          80s   10.244.1.8   desktop-worker   <none>           <none>
+ai-support-api-5747c55778-qb8v9   1/1     Running   0          65m   10.244.1.5   desktop-worker   <none>           <none>
+2026-12-02T07:57:04Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 138%/60%   1         3         3          65m
+NAME                              CPU(cores)   MEMORY(bytes)   
+ai-support-api-5747c55778-hr8ws   170m         520Mi           
+ai-support-api-5747c55778-mp2jn   74m          395Mi           
+ai-support-api-5747c55778-qb8v9   733m         654Mi           
+NAME                              READY   STATUS    RESTARTS   AGE   IP           NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-5747c55778-hr8ws   1/1     Running   0          95s   10.244.1.9   desktop-worker   <none>           <none>
+ai-support-api-5747c55778-mp2jn   1/1     Running   0          95s   10.244.1.8   desktop-worker   <none>           <none>
+ai-support-api-5747c55778-qb8v9   1/1     Running   0          65m   10.244.1.5   desktop-worker   <none>           <none>
+2026-12-02T07:57:19Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 130%/60%   1         3         3          65m
+NAME                              CPU(cores)   MEMORY(bytes)   
+ai-support-api-5747c55778-hr8ws   170m         520Mi           
+ai-support-api-5747c55778-mp2jn   69m          395Mi           
+ai-support-api-5747c55778-qb8v9   749m         654Mi           
+NAME                              READY   STATUS    RESTARTS   AGE    IP           NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-5747c55778-hr8ws   1/1     Running   0          110s   10.244.1.9   desktop-worker   <none>           <none>
+ai-support-api-5747c55778-mp2jn   1/1     Running   0          110s   10.244.1.8   desktop-worker   <none>           <none>
+ai-support-api-5747c55778-qb8v9   1/1     Running   0          65m    10.244.1.5   desktop-worker   <none>           <none>
+2026-12-02T07:57:34Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 131%/60%   1         3         3          66m
+NAME                              CPU(cores)   MEMORY(bytes)   
+ai-support-api-5747c55778-hr8ws   171m         521Mi           
+ai-support-api-5747c55778-mp2jn   69m          395Mi           
+ai-support-api-5747c55778-qb8v9   814m         654Mi           
+NAME                              READY   STATUS    RESTARTS   AGE    IP           NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-5747c55778-hr8ws   1/1     Running   0          2m5s   10.244.1.9   desktop-worker   <none>           <none>
+ai-support-api-5747c55778-mp2jn   1/1     Running   0          2m5s   10.244.1.8   desktop-worker   <none>           <none>
+ai-support-api-5747c55778-qb8v9   1/1     Running   0          66m    10.244.1.5   desktop-worker   <none>           <none>
+2026-12-02T07:57:50Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 140%/60%   1         3         3          66m
+NAME                              CPU(cores)   MEMORY(bytes)   
+ai-support-api-5747c55778-hr8ws   171m         521Mi           
+ai-support-api-5747c55778-mp2jn   71m          397Mi           
+ai-support-api-5747c55778-qb8v9   720m         655Mi           
+NAME                              READY   STATUS    RESTARTS   AGE     IP           NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-5747c55778-hr8ws   1/1     Running   0          2m21s   10.244.1.9   desktop-worker   <none>           <none>
+ai-support-api-5747c55778-mp2jn   1/1     Running   0          2m21s   10.244.1.8   desktop-worker   <none>           <none>
+ai-support-api-5747c55778-qb8v9   1/1     Running   0          66m     10.244.1.5   desktop-worker   <none>           <none>
+2026-12-02T07:58:05Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 128%/60%   1         3         3          66m
+NAME                              CPU(cores)   MEMORY(bytes)   
+ai-support-api-5747c55778-hr8ws   156m         526Mi           
+ai-support-api-5747c55778-mp2jn   65m          397Mi           
+ai-support-api-5747c55778-qb8v9   695m         654Mi           
+NAME                              READY   STATUS    RESTARTS   AGE     IP           NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-5747c55778-hr8ws   1/1     Running   0          2m36s   10.244.1.9   desktop-worker   <none>           <none>
+ai-support-api-5747c55778-mp2jn   1/1     Running   0          2m36s   10.244.1.8   desktop-worker   <none>           <none>
+ai-support-api-5747c55778-qb8v9   1/1     Running   0          66m     10.244.1.5   desktop-worker   <none>           <none>
+2026-12-02T07:58:20Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 122%/60%   1         3         3          66m
+NAME                              CPU(cores)   MEMORY(bytes)   
+ai-support-api-5747c55778-hr8ws   196m         531Mi           
+ai-support-api-5747c55778-mp2jn   68m          404Mi           
+ai-support-api-5747c55778-qb8v9   815m         654Mi           
+NAME                              READY   STATUS    RESTARTS   AGE     IP           NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-5747c55778-hr8ws   1/1     Running   0          2m51s   10.244.1.9   desktop-worker   <none>           <none>
+ai-support-api-5747c55778-mp2jn   1/1     Running   0          2m51s   10.244.1.8   desktop-worker   <none>           <none>
+ai-support-api-5747c55778-qb8v9   1/1     Running   0          66m     10.244.1.5   desktop-worker   <none>           <none>
+2026-12-02T07:58:35Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 143%/60%   1         3         3          67m
+NAME                              CPU(cores)   MEMORY(bytes)   
+ai-support-api-5747c55778-hr8ws   166m         533Mi           
+ai-support-api-5747c55778-mp2jn   69m          403Mi           
+ai-support-api-5747c55778-qb8v9   815m         654Mi           
+NAME                              READY   STATUS    RESTARTS   AGE    IP           NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-5747c55778-hr8ws   1/1     Running   0          3m6s   10.244.1.9   desktop-worker   <none>           <none>
+ai-support-api-5747c55778-mp2jn   1/1     Running   0          3m6s   10.244.1.8   desktop-worker   <none>           <none>
+ai-support-api-5747c55778-qb8v9   1/1     Running   0          67m    10.244.1.5   desktop-worker   <none>           <none>
+2026-12-02T07:58:50Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 140%/60%   1         3         3          67m
+NAME                              CPU(cores)   MEMORY(bytes)   
+ai-support-api-5747c55778-hr8ws   147m         403Mi           
+ai-support-api-5747c55778-mp2jn   61m          403Mi           
+ai-support-api-5747c55778-qb8v9   693m         655Mi           
+NAME                              READY   STATUS    RESTARTS   AGE     IP           NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-5747c55778-hr8ws   1/1     Running   0          3m21s   10.244.1.9   desktop-worker   <none>           <none>
+ai-support-api-5747c55778-mp2jn   1/1     Running   0          3m21s   10.244.1.8   desktop-worker   <none>           <none>
+ai-support-api-5747c55778-qb8v9   1/1     Running   0          67m     10.244.1.5   desktop-worker   <none>           <none>
+2026-12-02T07:59:05Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 120%/60%   1         3         3          67m
+NAME                              CPU(cores)   MEMORY(bytes)   
+ai-support-api-5747c55778-hr8ws   140m         403Mi           
+ai-support-api-5747c55778-mp2jn   58m          403Mi           
+ai-support-api-5747c55778-qb8v9   627m         655Mi           
+NAME                              READY   STATUS    RESTARTS   AGE     IP           NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-5747c55778-hr8ws   1/1     Running   0          3m36s   10.244.1.9   desktop-worker   <none>           <none>
+ai-support-api-5747c55778-mp2jn   1/1     Running   0          3m36s   10.244.1.8   desktop-worker   <none>           <none>
+ai-support-api-5747c55778-qb8v9   1/1     Running   0          67m     10.244.1.5   desktop-worker   <none>           <none>
+2026-12-02T07:59:20Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 110%/60%   1         3         3          67m
+NAME                              CPU(cores)   MEMORY(bytes)   
+ai-support-api-5747c55778-hr8ws   136m         403Mi           
+ai-support-api-5747c55778-mp2jn   58m          404Mi           
+ai-support-api-5747c55778-qb8v9   634m         656Mi           
+NAME                              READY   STATUS    RESTARTS   AGE     IP           NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-5747c55778-hr8ws   1/1     Running   0          3m51s   10.244.1.9   desktop-worker   <none>           <none>
+ai-support-api-5747c55778-mp2jn   1/1     Running   0          3m51s   10.244.1.8   desktop-worker   <none>           <none>
+ai-support-api-5747c55778-qb8v9   1/1     Running   0          67m     10.244.1.5   desktop-worker   <none>           <none>
+2026-12-02T07:59:36Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 110%/60%   1         3         3          68m
+NAME                              CPU(cores)   MEMORY(bytes)   
+ai-support-api-5747c55778-hr8ws   140m         404Mi           
+ai-support-api-5747c55778-mp2jn   58m          404Mi           
+ai-support-api-5747c55778-qb8v9   634m         655Mi           
+NAME                              READY   STATUS    RESTARTS   AGE    IP           NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-5747c55778-hr8ws   1/1     Running   0          4m7s   10.244.1.9   desktop-worker   <none>           <none>
+ai-support-api-5747c55778-mp2jn   1/1     Running   0          4m7s   10.244.1.8   desktop-worker   <none>           <none>
+ai-support-api-5747c55778-qb8v9   1/1     Running   0          68m    10.244.1.5   desktop-worker   <none>           <none>
+2026-12-02T07:59:51Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 110%/60%   1         3         3          68m
+NAME                              CPU(cores)   MEMORY(bytes)   
+ai-support-api-5747c55778-hr8ws   141m         403Mi           
+ai-support-api-5747c55778-mp2jn   59m          403Mi           
+ai-support-api-5747c55778-qb8v9   631m         656Mi           
+NAME                              READY   STATUS    RESTARTS   AGE     IP           NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-5747c55778-hr8ws   1/1     Running   0          4m22s   10.244.1.9   desktop-worker   <none>           <none>
+ai-support-api-5747c55778-mp2jn   1/1     Running   0          4m22s   10.244.1.8   desktop-worker   <none>           <none>
+ai-support-api-5747c55778-qb8v9   1/1     Running   0          68m     10.244.1.5   desktop-worker   <none>           <none>
+2026-12-02T08:00:06Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 110%/60%   1         3         3          68m
+NAME                              CPU(cores)   MEMORY(bytes)   
+ai-support-api-5747c55778-hr8ws   139m         403Mi           
+ai-support-api-5747c55778-mp2jn   57m          403Mi           
+ai-support-api-5747c55778-qb8v9   627m         656Mi           
+NAME                              READY   STATUS    RESTARTS   AGE     IP           NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-5747c55778-hr8ws   1/1     Running   0          4m37s   10.244.1.9   desktop-worker   <none>           <none>
+ai-support-api-5747c55778-mp2jn   1/1     Running   0          4m37s   10.244.1.8   desktop-worker   <none>           <none>
+ai-support-api-5747c55778-qb8v9   1/1     Running   0          68m     10.244.1.5   desktop-worker   <none>           <none>
+2026-12-02T09:14:01Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 353%/60%   1         3         1          142m
+NAME                              CPU(cores)   MEMORY(bytes)   
+ai-support-api-6945cf6576-47j9m   834m         708Mi           
+NAME                              READY   STATUS    RESTARTS   AGE   IP            NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-6945cf6576-47j9m   1/1     Running   0          18m   10.244.1.10   desktop-worker   <none>           <none>
+2026-12-02T09:14:16Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 333%/60%   1         3         1          142m
+NAME                              CPU(cores)   MEMORY(bytes)   
+ai-support-api-6945cf6576-47j9m   833m         707Mi           
+NAME                              READY   STATUS    RESTARTS   AGE   IP            NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-6945cf6576-2w5m7   1/1     Running   0          14s   10.244.1.12   desktop-worker   <none>           <none>
+ai-support-api-6945cf6576-47j9m   1/1     Running   0          18m   10.244.1.10   desktop-worker   <none>           <none>
+ai-support-api-6945cf6576-dtgkc   1/1     Running   0          14s   10.244.1.13   desktop-worker   <none>           <none>
+2026-12-02T09:14:32Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 333%/60%   1         3         3          143m
+NAME                              CPU(cores)   MEMORY(bytes)   
+ai-support-api-6945cf6576-2w5m7   348m         386Mi           
+ai-support-api-6945cf6576-47j9m   420m         760Mi           
+ai-support-api-6945cf6576-dtgkc   315m         382Mi           
+NAME                              READY   STATUS    RESTARTS   AGE   IP            NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-6945cf6576-2w5m7   1/1     Running   0          29s   10.244.1.12   desktop-worker   <none>           <none>
+ai-support-api-6945cf6576-47j9m   1/1     Running   0          19m   10.244.1.10   desktop-worker   <none>           <none>
+ai-support-api-6945cf6576-dtgkc   1/1     Running   0          29s   10.244.1.13   desktop-worker   <none>           <none>
+2026-12-02T09:14:47Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 168%/60%   1         3         3          143m
+NAME                              CPU(cores)   MEMORY(bytes)   
+ai-support-api-6945cf6576-2w5m7   128m         395Mi           
+ai-support-api-6945cf6576-47j9m   440m         796Mi           
+ai-support-api-6945cf6576-dtgkc   315m         382Mi           
+NAME                              READY   STATUS    RESTARTS   AGE   IP            NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-6945cf6576-2w5m7   1/1     Running   0          44s   10.244.1.12   desktop-worker   <none>           <none>
+ai-support-api-6945cf6576-47j9m   1/1     Running   0          19m   10.244.1.10   desktop-worker   <none>           <none>
+ai-support-api-6945cf6576-dtgkc   1/1     Running   0          44s   10.244.1.13   desktop-worker   <none>           <none>
+2026-12-02T09:15:02Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 113%/60%   1         3         3          143m
+NAME                              CPU(cores)   MEMORY(bytes)   
+ai-support-api-6945cf6576-2w5m7   154m         396Mi           
+ai-support-api-6945cf6576-47j9m   408m         807Mi           
+ai-support-api-6945cf6576-dtgkc   211m         384Mi           
+NAME                              READY   STATUS    RESTARTS   AGE   IP            NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-6945cf6576-2w5m7   1/1     Running   0          59s   10.244.1.12   desktop-worker   <none>           <none>
+ai-support-api-6945cf6576-47j9m   1/1     Running   0          19m   10.244.1.10   desktop-worker   <none>           <none>
+ai-support-api-6945cf6576-dtgkc   1/1     Running   0          59s   10.244.1.13   desktop-worker   <none>           <none>
+2026-12-02T09:15:17Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 103%/60%   1         3         3          143m
+NAME                              CPU(cores)   MEMORY(bytes)   
+ai-support-api-6945cf6576-2w5m7   153m         397Mi           
+ai-support-api-6945cf6576-47j9m   418m         808Mi           
+ai-support-api-6945cf6576-dtgkc   242m         390Mi           
+NAME                              READY   STATUS    RESTARTS   AGE   IP            NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-6945cf6576-2w5m7   1/1     Running   0          74s   10.244.1.12   desktop-worker   <none>           <none>
+ai-support-api-6945cf6576-47j9m   1/1     Running   0          19m   10.244.1.10   desktop-worker   <none>           <none>
+ai-support-api-6945cf6576-dtgkc   1/1     Running   0          74s   10.244.1.13   desktop-worker   <none>           <none>
+2026-12-02T09:15:32Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 108%/60%   1         3         3          144m
+NAME                              CPU(cores)   MEMORY(bytes)   
+ai-support-api-6945cf6576-2w5m7   162m         400Mi           
+ai-support-api-6945cf6576-47j9m   436m         716Mi           
+ai-support-api-6945cf6576-dtgkc   246m         391Mi           
+NAME                              READY   STATUS    RESTARTS   AGE   IP            NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-6945cf6576-2w5m7   1/1     Running   0          89s   10.244.1.12   desktop-worker   <none>           <none>
+ai-support-api-6945cf6576-47j9m   1/1     Running   0          20m   10.244.1.10   desktop-worker   <none>           <none>
+ai-support-api-6945cf6576-dtgkc   1/1     Running   0          89s   10.244.1.13   desktop-worker   <none>           <none>
+2026-12-02T09:15:47Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 112%/60%   1         3         3          144m
+NAME                              CPU(cores)   MEMORY(bytes)   
+ai-support-api-6945cf6576-2w5m7   188m         403Mi           
+ai-support-api-6945cf6576-47j9m   477m         724Mi           
+ai-support-api-6945cf6576-dtgkc   288m         398Mi           
+NAME                              READY   STATUS    RESTARTS   AGE    IP            NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-6945cf6576-2w5m7   1/1     Running   0          104s   10.244.1.12   desktop-worker   <none>           <none>
+ai-support-api-6945cf6576-47j9m   1/1     Running   0          20m    10.244.1.10   desktop-worker   <none>           <none>
+ai-support-api-6945cf6576-dtgkc   1/1     Running   0          104s   10.244.1.13   desktop-worker   <none>           <none>
+2026-12-02T09:16:02Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 127%/60%   1         3         3          144m
+NAME                              CPU(cores)   MEMORY(bytes)   
+ai-support-api-6945cf6576-2w5m7   178m         404Mi           
+ai-support-api-6945cf6576-47j9m   471m         747Mi           
+ai-support-api-6945cf6576-dtgkc   282m         399Mi           
+NAME                              READY   STATUS    RESTARTS   AGE   IP            NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-6945cf6576-2w5m7   1/1     Running   0          2m    10.244.1.12   desktop-worker   <none>           <none>
+ai-support-api-6945cf6576-47j9m   1/1     Running   0          20m   10.244.1.10   desktop-worker   <none>           <none>
+ai-support-api-6945cf6576-dtgkc   1/1     Running   0          2m    10.244.1.13   desktop-worker   <none>           <none>
+2026-12-02T09:16:18Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 124%/60%   1         3         3          144m
+NAME                              CPU(cores)   MEMORY(bytes)   
+ai-support-api-6945cf6576-2w5m7   183m         403Mi           
+ai-support-api-6945cf6576-47j9m   508m         752Mi           
+ai-support-api-6945cf6576-dtgkc   282m         399Mi           
+NAME                              READY   STATUS    RESTARTS   AGE     IP            NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-6945cf6576-2w5m7   1/1     Running   0          2m15s   10.244.1.12   desktop-worker   <none>           <none>
+ai-support-api-6945cf6576-47j9m   1/1     Running   0          20m     10.244.1.10   desktop-worker   <none>           <none>
+ai-support-api-6945cf6576-dtgkc   1/1     Running   0          2m15s   10.244.1.13   desktop-worker   <none>           <none>
+2026-12-02T09:16:33Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 129%/60%   1         3         3          145m
+NAME                              CPU(cores)   MEMORY(bytes)   
+ai-support-api-6945cf6576-2w5m7   167m         404Mi           
+ai-support-api-6945cf6576-47j9m   425m         754Mi           
+ai-support-api-6945cf6576-dtgkc   267m         399Mi           
+NAME                              READY   STATUS    RESTARTS   AGE     IP            NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-6945cf6576-2w5m7   1/1     Running   0          2m30s   10.244.1.12   desktop-worker   <none>           <none>
+ai-support-api-6945cf6576-47j9m   1/1     Running   0          21m     10.244.1.10   desktop-worker   <none>           <none>
+ai-support-api-6945cf6576-dtgkc   1/1     Running   0          2m30s   10.244.1.13   desktop-worker   <none>           <none>
+2026-12-02T09:16:48Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 114%/60%   1         3         3          145m
+NAME                              CPU(cores)   MEMORY(bytes)   
+ai-support-api-6945cf6576-2w5m7   156m         404Mi           
+ai-support-api-6945cf6576-47j9m   421m         656Mi           
+ai-support-api-6945cf6576-dtgkc   251m         399Mi           
+NAME                              READY   STATUS    RESTARTS   AGE     IP            NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-6945cf6576-2w5m7   1/1     Running   0          2m45s   10.244.1.12   desktop-worker   <none>           <none>
+ai-support-api-6945cf6576-47j9m   1/1     Running   0          21m     10.244.1.10   desktop-worker   <none>           <none>
+ai-support-api-6945cf6576-dtgkc   1/1     Running   0          2m45s   10.244.1.13   desktop-worker   <none>           <none>
+2026-12-02T09:17:03Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 110%/60%   1         3         3          145m
+NAME                              CPU(cores)   MEMORY(bytes)   
+ai-support-api-6945cf6576-2w5m7   168m         405Mi           
+ai-support-api-6945cf6576-47j9m   441m         658Mi           
+ai-support-api-6945cf6576-dtgkc   258m         400Mi           
+NAME                              READY   STATUS    RESTARTS   AGE   IP            NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-6945cf6576-2w5m7   1/1     Running   0          3m    10.244.1.12   desktop-worker   <none>           <none>
+ai-support-api-6945cf6576-47j9m   1/1     Running   0          21m   10.244.1.10   desktop-worker   <none>           <none>
+ai-support-api-6945cf6576-dtgkc   1/1     Running   0          3m    10.244.1.13   desktop-worker   <none>           <none>
+2026-12-02T09:17:18Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 109%/60%   1         3         3          145m
+NAME                              CPU(cores)   MEMORY(bytes)   
+ai-support-api-6945cf6576-2w5m7   153m         405Mi           
+ai-support-api-6945cf6576-47j9m   422m         657Mi           
+ai-support-api-6945cf6576-dtgkc   246m         400Mi           
+NAME                              READY   STATUS    RESTARTS   AGE     IP            NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-6945cf6576-2w5m7   1/1     Running   0          3m15s   10.244.1.12   desktop-worker   <none>           <none>
+ai-support-api-6945cf6576-47j9m   1/1     Running   0          21m     10.244.1.10   desktop-worker   <none>           <none>
+ai-support-api-6945cf6576-dtgkc   1/1     Running   0          3m15s   10.244.1.13   desktop-worker   <none>           <none>
+2026-12-02T09:17:33Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 106%/60%   1         3         3          146m
+NAME                              CPU(cores)   MEMORY(bytes)   
+ai-support-api-6945cf6576-2w5m7   152m         406Mi           
+ai-support-api-6945cf6576-47j9m   408m         657Mi           
+ai-support-api-6945cf6576-dtgkc   239m         401Mi           
+NAME                              READY   STATUS    RESTARTS   AGE     IP            NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-6945cf6576-2w5m7   1/1     Running   0          3m30s   10.244.1.12   desktop-worker   <none>           <none>
+ai-support-api-6945cf6576-47j9m   1/1     Running   0          22m     10.244.1.10   desktop-worker   <none>           <none>
+ai-support-api-6945cf6576-dtgkc   1/1     Running   0          3m30s   10.244.1.13   desktop-worker   <none>           <none>
+2026-12-02T09:17:48Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 107%/60%   1         3         3          146m
+NAME                              CPU(cores)   MEMORY(bytes)   
+ai-support-api-6945cf6576-2w5m7   154m         405Mi           
+ai-support-api-6945cf6576-47j9m   408m         657Mi           
+ai-support-api-6945cf6576-dtgkc   241m         401Mi           
+NAME                              READY   STATUS    RESTARTS   AGE     IP            NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-6945cf6576-2w5m7   1/1     Running   0          3m46s   10.244.1.12   desktop-worker   <none>           <none>
+ai-support-api-6945cf6576-47j9m   1/1     Running   0          22m     10.244.1.10   desktop-worker   <none>           <none>
+ai-support-api-6945cf6576-dtgkc   1/1     Running   0          3m46s   10.244.1.13   desktop-worker   <none>           <none>
+2026-12-02T09:18:04Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 109%/60%   1         3         3          146m
+NAME                              CPU(cores)   MEMORY(bytes)   
+ai-support-api-6945cf6576-2w5m7   157m         406Mi           
+ai-support-api-6945cf6576-47j9m   415m         658Mi           
+ai-support-api-6945cf6576-dtgkc   252m         401Mi           
+NAME                              READY   STATUS    RESTARTS   AGE    IP            NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-6945cf6576-2w5m7   1/1     Running   0          4m1s   10.244.1.12   desktop-worker   <none>           <none>
+ai-support-api-6945cf6576-47j9m   1/1     Running   0          22m    10.244.1.10   desktop-worker   <none>           <none>
+ai-support-api-6945cf6576-dtgkc   1/1     Running   0          4m1s   10.244.1.13   desktop-worker   <none>           <none>
+2026-12-02T09:18:19Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 108%/60%   1         3         3          146m
+NAME                              CPU(cores)   MEMORY(bytes)   
+ai-support-api-6945cf6576-2w5m7   152m         406Mi           
+ai-support-api-6945cf6576-47j9m   414m         660Mi           
+ai-support-api-6945cf6576-dtgkc   244m         403Mi           
+NAME                              READY   STATUS    RESTARTS   AGE     IP            NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-6945cf6576-2w5m7   1/1     Running   0          4m16s   10.244.1.12   desktop-worker   <none>           <none>
+ai-support-api-6945cf6576-47j9m   1/1     Running   0          22m     10.244.1.10   desktop-worker   <none>           <none>
+ai-support-api-6945cf6576-dtgkc   1/1     Running   0          4m16s   10.244.1.13   desktop-worker   <none>           <none>
+2026-12-02T09:18:34Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 116%/60%   1         3         3          147m
+NAME                              CPU(cores)   MEMORY(bytes)   
+ai-support-api-6945cf6576-2w5m7   176m         407Mi           
+ai-support-api-6945cf6576-47j9m   428m         659Mi           
+ai-support-api-6945cf6576-dtgkc   273m         404Mi           
+NAME                              READY   STATUS    RESTARTS   AGE     IP            NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-6945cf6576-2w5m7   1/1     Running   0          4m31s   10.244.1.12   desktop-worker   <none>           <none>
+ai-support-api-6945cf6576-47j9m   1/1     Running   0          23m     10.244.1.10   desktop-worker   <none>           <none>
+ai-support-api-6945cf6576-dtgkc   1/1     Running   0          4m31s   10.244.1.13   desktop-worker   <none>           <none>
+2026-12-02T09:18:49Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 143%/60%   1         3         3          147m
+NAME                              CPU(cores)   MEMORY(bytes)   
+ai-support-api-6945cf6576-2w5m7   163m         407Mi           
+ai-support-api-6945cf6576-47j9m   450m         659Mi           
+ai-support-api-6945cf6576-dtgkc   267m         405Mi           
+NAME                              READY   STATUS    RESTARTS   AGE     IP            NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-6945cf6576-2w5m7   1/1     Running   0          4m46s   10.244.1.12   desktop-worker   <none>           <none>
+ai-support-api-6945cf6576-47j9m   1/1     Running   0          23m     10.244.1.10   desktop-worker   <none>           <none>
+ai-support-api-6945cf6576-dtgkc   1/1     Running   0          4m46s   10.244.1.13   desktop-worker   <none>           <none>
+2026-12-03T11:09:27Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 356%/60%   1         3         1          28h
+NAME                             CPU(cores)   MEMORY(bytes)   
+ai-support-api-7f9859d77-vjh9z   948m         740Mi           
+NAME                             READY   STATUS    RESTARTS   AGE     IP            NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-7f9859d77-vjh9z   1/1     Running   0          3h52m   10.244.1.14   desktop-worker   <none>           <none>
+2026-12-03T11:09:42Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 379%/60%   1         3         1          28h
+NAME                             CPU(cores)   MEMORY(bytes)   
+ai-support-api-7f9859d77-vjh9z   948m         740Mi           
+NAME                             READY   STATUS    RESTARTS   AGE     IP            NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-7f9859d77-ddnb5   1/1     Running   0          12s     10.244.1.15   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-mzrvj   1/1     Running   0          12s     10.244.1.16   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-vjh9z   1/1     Running   0          3h53m   10.244.1.14   desktop-worker   <none>           <none>
+2026-12-03T11:09:57Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 379%/60%   1         3         3          28h
+NAME                             CPU(cores)   MEMORY(bytes)   
+ai-support-api-7f9859d77-ddnb5   419m         590Mi           
+ai-support-api-7f9859d77-mzrvj   498m         402Mi           
+ai-support-api-7f9859d77-vjh9z   637m         634Mi           
+NAME                             READY   STATUS    RESTARTS   AGE     IP            NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-7f9859d77-ddnb5   1/1     Running   0          28s     10.244.1.15   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-mzrvj   1/1     Running   0          28s     10.244.1.16   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-vjh9z   1/1     Running   0          3h53m   10.244.1.14   desktop-worker   <none>           <none>
+2026-12-03T11:10:13Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 254%/60%   1         3         3          28h
+NAME                             CPU(cores)   MEMORY(bytes)   
+ai-support-api-7f9859d77-ddnb5   210m         594Mi           
+ai-support-api-7f9859d77-mzrvj   176m         405Mi           
+ai-support-api-7f9859d77-vjh9z   602m         639Mi           
+NAME                             READY   STATUS    RESTARTS   AGE     IP            NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-7f9859d77-ddnb5   1/1     Running   0          43s     10.244.1.15   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-mzrvj   1/1     Running   0          43s     10.244.1.16   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-vjh9z   1/1     Running   0          3h53m   10.244.1.14   desktop-worker   <none>           <none>
+2026-12-03T11:10:28Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 131%/60%   1         3         3          28h
+NAME                             CPU(cores)   MEMORY(bytes)   
+ai-support-api-7f9859d77-ddnb5   195m         595Mi           
+ai-support-api-7f9859d77-mzrvj   180m         405Mi           
+ai-support-api-7f9859d77-vjh9z   579m         641Mi           
+NAME                             READY   STATUS    RESTARTS   AGE     IP            NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-7f9859d77-ddnb5   1/1     Running   0          58s     10.244.1.15   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-mzrvj   1/1     Running   0          58s     10.244.1.16   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-vjh9z   1/1     Running   0          3h53m   10.244.1.14   desktop-worker   <none>           <none>
+2026-12-03T11:10:43Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 127%/60%   1         3         3          28h
+NAME                             CPU(cores)   MEMORY(bytes)   
+ai-support-api-7f9859d77-ddnb5   270m         597Mi           
+ai-support-api-7f9859d77-mzrvj   262m         412Mi           
+ai-support-api-7f9859d77-vjh9z   733m         652Mi           
+NAME                             READY   STATUS    RESTARTS   AGE     IP            NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-7f9859d77-ddnb5   1/1     Running   0          73s     10.244.1.15   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-mzrvj   1/1     Running   0          73s     10.244.1.16   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-vjh9z   1/1     Running   0          3h54m   10.244.1.14   desktop-worker   <none>           <none>
+2026-12-03T11:10:58Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 168%/60%   1         3         3          28h
+NAME                             CPU(cores)   MEMORY(bytes)   
+ai-support-api-7f9859d77-ddnb5   267m         413Mi           
+ai-support-api-7f9859d77-mzrvj   240m         420Mi           
+ai-support-api-7f9859d77-vjh9z   733m         652Mi           
+NAME                             READY   STATUS    RESTARTS   AGE     IP            NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-7f9859d77-ddnb5   1/1     Running   0          88s     10.244.1.15   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-mzrvj   1/1     Running   0          88s     10.244.1.16   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-vjh9z   1/1     Running   0          3h54m   10.244.1.14   desktop-worker   <none>           <none>
+2026-12-03T11:11:13Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 165%/60%   1         3         3          28h
+NAME                             CPU(cores)   MEMORY(bytes)   
+ai-support-api-7f9859d77-ddnb5   280m         413Mi           
+ai-support-api-7f9859d77-mzrvj   214m         422Mi           
+ai-support-api-7f9859d77-vjh9z   677m         655Mi           
+NAME                             READY   STATUS    RESTARTS   AGE     IP            NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-7f9859d77-ddnb5   1/1     Running   0          103s    10.244.1.15   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-mzrvj   1/1     Running   0          103s    10.244.1.16   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-vjh9z   1/1     Running   0          3h54m   10.244.1.14   desktop-worker   <none>           <none>
+2026-12-03T11:11:28Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 156%/60%   1         3         3          28h
+NAME                             CPU(cores)   MEMORY(bytes)   
+ai-support-api-7f9859d77-ddnb5   280m         413Mi           
+ai-support-api-7f9859d77-mzrvj   293m         426Mi           
+ai-support-api-7f9859d77-vjh9z   725m         657Mi           
+NAME                             READY   STATUS    RESTARTS   AGE     IP            NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-7f9859d77-ddnb5   1/1     Running   0          119s    10.244.1.15   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-mzrvj   1/1     Running   0          119s    10.244.1.16   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-vjh9z   1/1     Running   0          3h54m   10.244.1.14   desktop-worker   <none>           <none>
+2026-12-03T11:11:44Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 173%/60%   1         3         3          28h
+NAME                             CPU(cores)   MEMORY(bytes)   
+ai-support-api-7f9859d77-ddnb5   301m         413Mi           
+ai-support-api-7f9859d77-mzrvj   245m         432Mi           
+ai-support-api-7f9859d77-vjh9z   791m         669Mi           
+NAME                             READY   STATUS    RESTARTS   AGE     IP            NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-7f9859d77-ddnb5   1/1     Running   0          2m14s   10.244.1.15   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-mzrvj   1/1     Running   0          2m14s   10.244.1.16   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-vjh9z   1/1     Running   0          3h55m   10.244.1.14   desktop-worker   <none>           <none>
+2026-12-03T11:11:59Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 178%/60%   1         3         3          28h
+NAME                             CPU(cores)   MEMORY(bytes)   
+ai-support-api-7f9859d77-ddnb5   262m         414Mi           
+ai-support-api-7f9859d77-mzrvj   270m         436Mi           
+ai-support-api-7f9859d77-vjh9z   791m         669Mi           
+NAME                             READY   STATUS    RESTARTS   AGE     IP            NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-7f9859d77-ddnb5   1/1     Running   0          2m29s   10.244.1.15   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-mzrvj   1/1     Running   0          2m29s   10.244.1.16   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-vjh9z   1/1     Running   0          3h55m   10.244.1.14   desktop-worker   <none>           <none>
+2026-12-03T11:12:14Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 176%/60%   1         3         3          28h
+NAME                             CPU(cores)   MEMORY(bytes)   
+ai-support-api-7f9859d77-ddnb5   262m         414Mi           
+ai-support-api-7f9859d77-mzrvj   259m         421Mi           
+ai-support-api-7f9859d77-vjh9z   763m         676Mi           
+NAME                             READY   STATUS    RESTARTS   AGE     IP            NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-7f9859d77-ddnb5   1/1     Running   0          2m44s   10.244.1.15   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-mzrvj   1/1     Running   0          2m44s   10.244.1.16   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-vjh9z   1/1     Running   0          3h55m   10.244.1.14   desktop-worker   <none>           <none>
+2026-12-03T11:12:29Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 171%/60%   1         3         3          28h
+NAME                             CPU(cores)   MEMORY(bytes)   
+ai-support-api-7f9859d77-ddnb5   283m         408Mi           
+ai-support-api-7f9859d77-mzrvj   249m         422Mi           
+ai-support-api-7f9859d77-vjh9z   736m         622Mi           
+NAME                             READY   STATUS    RESTARTS   AGE     IP            NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-7f9859d77-ddnb5   1/1     Running   0          2m59s   10.244.1.15   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-mzrvj   1/1     Running   0          2m59s   10.244.1.16   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-vjh9z   1/1     Running   0          3h55m   10.244.1.14   desktop-worker   <none>           <none>
+2026-12-03T11:12:44Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 169%/60%   1         3         3          28h
+NAME                             CPU(cores)   MEMORY(bytes)   
+ai-support-api-7f9859d77-ddnb5   248m         409Mi           
+ai-support-api-7f9859d77-mzrvj   224m         422Mi           
+ai-support-api-7f9859d77-vjh9z   737m         623Mi           
+NAME                             READY   STATUS    RESTARTS   AGE     IP            NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-7f9859d77-ddnb5   1/1     Running   0          3m14s   10.244.1.15   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-mzrvj   1/1     Running   0          3m14s   10.244.1.16   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-vjh9z   1/1     Running   0          3h56m   10.244.1.14   desktop-worker   <none>           <none>
+2026-12-03T11:12:59Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 161%/60%   1         3         3          28h
+NAME                             CPU(cores)   MEMORY(bytes)   
+ai-support-api-7f9859d77-ddnb5   236m         409Mi           
+ai-support-api-7f9859d77-mzrvj   217m         422Mi           
+ai-support-api-7f9859d77-vjh9z   596m         623Mi           
+NAME                             READY   STATUS    RESTARTS   AGE     IP            NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-7f9859d77-ddnb5   1/1     Running   0          3m30s   10.244.1.15   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-mzrvj   1/1     Running   0          3m30s   10.244.1.16   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-vjh9z   1/1     Running   0          3h56m   10.244.1.14   desktop-worker   <none>           <none>
+2026-12-03T11:13:15Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 139%/60%   1         3         3          28h
+NAME                             CPU(cores)   MEMORY(bytes)   
+ai-support-api-7f9859d77-ddnb5   236m         409Mi           
+ai-support-api-7f9859d77-mzrvj   178m         423Mi           
+ai-support-api-7f9859d77-vjh9z   567m         622Mi           
+NAME                             READY   STATUS    RESTARTS   AGE     IP            NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-7f9859d77-ddnb5   1/1     Running   0          3m45s   10.244.1.15   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-mzrvj   1/1     Running   0          3m45s   10.244.1.16   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-vjh9z   1/1     Running   0          3h56m   10.244.1.14   desktop-worker   <none>           <none>
+2026-12-03T11:13:30Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 128%/60%   1         3         3          28h
+NAME                             CPU(cores)   MEMORY(bytes)   
+ai-support-api-7f9859d77-ddnb5   198m         410Mi           
+ai-support-api-7f9859d77-mzrvj   178m         423Mi           
+ai-support-api-7f9859d77-vjh9z   586m         624Mi           
+NAME                             READY   STATUS    RESTARTS   AGE     IP            NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-7f9859d77-ddnb5   1/1     Running   0          4m      10.244.1.15   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-mzrvj   1/1     Running   0          4m      10.244.1.16   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-vjh9z   1/1     Running   0          3h56m   10.244.1.14   desktop-worker   <none>           <none>
+2026-12-03T11:13:45Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 136%/60%   1         3         3          28h
+NAME                             CPU(cores)   MEMORY(bytes)   
+ai-support-api-7f9859d77-ddnb5   237m         410Mi           
+ai-support-api-7f9859d77-mzrvj   197m         423Mi           
+ai-support-api-7f9859d77-vjh9z   586m         624Mi           
+NAME                             READY   STATUS    RESTARTS   AGE     IP            NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-7f9859d77-ddnb5   1/1     Running   0          4m15s   10.244.1.15   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-mzrvj   1/1     Running   0          4m15s   10.244.1.16   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-vjh9z   1/1     Running   0          3h57m   10.244.1.14   desktop-worker   <none>           <none>
+2026-12-03T11:14:00Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 162%/60%   1         3         3          28h
+NAME                             CPU(cores)   MEMORY(bytes)   
+ai-support-api-7f9859d77-ddnb5   239m         409Mi           
+ai-support-api-7f9859d77-mzrvj   230m         427Mi           
+ai-support-api-7f9859d77-vjh9z   746m         623Mi           
+NAME                             READY   STATUS    RESTARTS   AGE     IP            NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-7f9859d77-ddnb5   1/1     Running   0          4m30s   10.244.1.15   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-mzrvj   1/1     Running   0          4m30s   10.244.1.16   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-vjh9z   1/1     Running   0          3h57m   10.244.1.14   desktop-worker   <none>           <none>
+2026-12-03T11:14:15Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 163%/60%   1         3         3          28h
+NAME                             CPU(cores)   MEMORY(bytes)   
+ai-support-api-7f9859d77-ddnb5   277m         410Mi           
+ai-support-api-7f9859d77-mzrvj   230m         427Mi           
+ai-support-api-7f9859d77-vjh9z   717m         624Mi           
+NAME                             READY   STATUS    RESTARTS   AGE     IP            NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-7f9859d77-ddnb5   1/1     Running   0          4m45s   10.244.1.15   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-mzrvj   1/1     Running   0          4m45s   10.244.1.16   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-vjh9z   1/1     Running   0          3h57m   10.244.1.14   desktop-worker   <none>           <none>
+2026-12-03T12:47:31Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 383%/60%   1         3         1          29h
+NAME                             CPU(cores)   MEMORY(bytes)   
+ai-support-api-7f9859d77-vjh9z   959m         649Mi           
+NAME                             READY   STATUS    RESTARTS   AGE     IP            NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-7f9859d77-vjh9z   1/1     Running   0          5h30m   10.244.1.14   desktop-worker   <none>           <none>
+2026-12-03T12:47:46Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 392%/60%   1         3         1          29h
+NAME                             CPU(cores)   MEMORY(bytes)   
+ai-support-api-7f9859d77-vjh9z   980m         649Mi           
+NAME                             READY   STATUS    RESTARTS   AGE     IP            NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-7f9859d77-7k5cm   0/1     Running   0          10s     10.244.1.17   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-swcqc   0/1     Running   0          10s     10.244.1.18   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-vjh9z   1/1     Running   0          5h31m   10.244.1.14   desktop-worker   <none>           <none>
+2026-12-03T12:48:01Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 258%/60%   1         3         3          29h
+NAME                             CPU(cores)   MEMORY(bytes)   
+ai-support-api-7f9859d77-7k5cm   375m         387Mi           
+ai-support-api-7f9859d77-swcqc   322m         232Mi           
+ai-support-api-7f9859d77-vjh9z   645m         649Mi           
+NAME                             READY   STATUS    RESTARTS   AGE     IP            NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-7f9859d77-7k5cm   1/1     Running   0          25s     10.244.1.17   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-swcqc   1/1     Running   0          25s     10.244.1.18   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-vjh9z   1/1     Running   0          5h31m   10.244.1.14   desktop-worker   <none>           <none>
+2026-12-03T12:48:16Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 187%/60%   1         3         3          29h
+NAME                             CPU(cores)   MEMORY(bytes)   
+ai-support-api-7f9859d77-7k5cm   238m         465Mi           
+ai-support-api-7f9859d77-swcqc   436m         400Mi           
+ai-support-api-7f9859d77-vjh9z   733m         707Mi           
+NAME                             READY   STATUS    RESTARTS   AGE     IP            NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-7f9859d77-7k5cm   1/1     Running   0          41s     10.244.1.17   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-swcqc   1/1     Running   0          41s     10.244.1.18   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-vjh9z   1/1     Running   0          5h31m   10.244.1.14   desktop-worker   <none>           <none>
+2026-12-03T12:48:32Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 169%/60%   1         3         3          29h
+NAME                             CPU(cores)   MEMORY(bytes)   
+ai-support-api-7f9859d77-7k5cm   206m         467Mi           
+ai-support-api-7f9859d77-swcqc   150m         400Mi           
+ai-support-api-7f9859d77-vjh9z   917m         713Mi           
+NAME                             READY   STATUS    RESTARTS   AGE     IP            NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-7f9859d77-7k5cm   1/1     Running   0          56s     10.244.1.17   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-swcqc   1/1     Running   0          56s     10.244.1.18   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-vjh9z   1/1     Running   0          5h31m   10.244.1.14   desktop-worker   <none>           <none>
+2026-12-03T12:48:47Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 169%/60%   1         3         3          29h
+NAME                             CPU(cores)   MEMORY(bytes)   
+ai-support-api-7f9859d77-7k5cm   183m         467Mi           
+ai-support-api-7f9859d77-swcqc   164m         400Mi           
+ai-support-api-7f9859d77-vjh9z   921m         713Mi           
+NAME                             READY   STATUS    RESTARTS   AGE     IP            NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-7f9859d77-7k5cm   1/1     Running   0          71s     10.244.1.17   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-swcqc   1/1     Running   0          71s     10.244.1.18   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-vjh9z   1/1     Running   0          5h32m   10.244.1.14   desktop-worker   <none>           <none>
+2026-12-03T12:49:02Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 180%/60%   1         3         3          29h
+NAME                             CPU(cores)   MEMORY(bytes)   
+ai-support-api-7f9859d77-7k5cm   203m         468Mi           
+ai-support-api-7f9859d77-swcqc   180m         401Mi           
+ai-support-api-7f9859d77-vjh9z   968m         716Mi           
+NAME                             READY   STATUS    RESTARTS   AGE     IP            NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-7f9859d77-7k5cm   1/1     Running   0          86s     10.244.1.17   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-swcqc   1/1     Running   0          86s     10.244.1.18   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-vjh9z   1/1     Running   0          5h32m   10.244.1.14   desktop-worker   <none>           <none>
+2026-12-03T12:49:17Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 171%/60%   1         3         3          29h
+NAME                             CPU(cores)   MEMORY(bytes)   
+ai-support-api-7f9859d77-7k5cm   188m         388Mi           
+ai-support-api-7f9859d77-swcqc   160m         391Mi           
+ai-support-api-7f9859d77-vjh9z   935m         717Mi           
+NAME                             READY   STATUS    RESTARTS   AGE     IP            NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-7f9859d77-7k5cm   1/1     Running   0          101s    10.244.1.17   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-swcqc   1/1     Running   0          101s    10.244.1.18   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-vjh9z   1/1     Running   0          5h32m   10.244.1.14   desktop-worker   <none>           <none>
+2026-12-03T12:49:32Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 168%/60%   1         3         3          29h
+NAME                             CPU(cores)   MEMORY(bytes)   
+ai-support-api-7f9859d77-7k5cm   188m         388Mi           
+ai-support-api-7f9859d77-swcqc   139m         391Mi           
+ai-support-api-7f9859d77-vjh9z   939m         717Mi           
+NAME                             READY   STATUS    RESTARTS   AGE     IP            NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-7f9859d77-7k5cm   1/1     Running   0          116s    10.244.1.17   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-swcqc   1/1     Running   0          116s    10.244.1.18   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-vjh9z   1/1     Running   0          5h32m   10.244.1.14   desktop-worker   <none>           <none>
+2026-12-03T12:49:47Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 181%/60%   1         3         3          29h
+NAME                             CPU(cores)   MEMORY(bytes)   
+ai-support-api-7f9859d77-7k5cm   223m         392Mi           
+ai-support-api-7f9859d77-swcqc   203m         391Mi           
+ai-support-api-7f9859d77-vjh9z   938m         718Mi           
+NAME                             READY   STATUS    RESTARTS   AGE     IP            NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-7f9859d77-7k5cm   1/1     Running   0          2m12s   10.244.1.17   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-swcqc   1/1     Running   0          2m12s   10.244.1.18   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-vjh9z   1/1     Running   0          5h33m   10.244.1.14   desktop-worker   <none>           <none>
+2026-12-03T12:50:03Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 168%/60%   1         3         3          29h
+NAME                             CPU(cores)   MEMORY(bytes)   
+ai-support-api-7f9859d77-7k5cm   179m         392Mi           
+ai-support-api-7f9859d77-swcqc   154m         394Mi           
+ai-support-api-7f9859d77-vjh9z   928m         722Mi           
+NAME                             READY   STATUS    RESTARTS   AGE     IP            NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-7f9859d77-7k5cm   1/1     Running   0          2m27s   10.244.1.17   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-swcqc   1/1     Running   0          2m27s   10.244.1.18   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-vjh9z   1/1     Running   0          5h33m   10.244.1.14   desktop-worker   <none>           <none>
+2026-12-03T12:50:18Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 162%/60%   1         3         3          29h
+NAME                             CPU(cores)   MEMORY(bytes)   
+ai-support-api-7f9859d77-7k5cm   170m         392Mi           
+ai-support-api-7f9859d77-swcqc   144m         395Mi           
+ai-support-api-7f9859d77-vjh9z   903m         723Mi           
+NAME                             READY   STATUS    RESTARTS   AGE     IP            NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-7f9859d77-7k5cm   1/1     Running   0          2m42s   10.244.1.17   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-swcqc   1/1     Running   0          2m42s   10.244.1.18   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-vjh9z   1/1     Running   0          5h33m   10.244.1.14   desktop-worker   <none>           <none>
+2026-12-03T12:50:33Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 159%/60%   1         3         3          29h
+NAME                             CPU(cores)   MEMORY(bytes)   
+ai-support-api-7f9859d77-7k5cm   162m         391Mi           
+ai-support-api-7f9859d77-swcqc   144m         394Mi           
+ai-support-api-7f9859d77-vjh9z   891m         724Mi           
+NAME                             READY   STATUS    RESTARTS   AGE     IP            NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-7f9859d77-7k5cm   1/1     Running   0          2m57s   10.244.1.17   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-swcqc   1/1     Running   0          2m57s   10.244.1.18   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-vjh9z   1/1     Running   0          5h33m   10.244.1.14   desktop-worker   <none>           <none>
+2026-12-03T12:50:48Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 152%/60%   1         3         3          29h
+NAME                             CPU(cores)   MEMORY(bytes)   
+ai-support-api-7f9859d77-7k5cm   155m         393Mi           
+ai-support-api-7f9859d77-swcqc   130m         394Mi           
+ai-support-api-7f9859d77-vjh9z   857m         723Mi           
+NAME                             READY   STATUS    RESTARTS   AGE     IP            NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-7f9859d77-7k5cm   1/1     Running   0          3m12s   10.244.1.17   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-swcqc   1/1     Running   0          3m12s   10.244.1.18   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-vjh9z   1/1     Running   0          5h34m   10.244.1.14   desktop-worker   <none>           <none>
+2026-12-03T12:51:03Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 159%/60%   1         3         3          29h
+NAME                             CPU(cores)   MEMORY(bytes)   
+ai-support-api-7f9859d77-7k5cm   157m         392Mi           
+ai-support-api-7f9859d77-swcqc   135m         395Mi           
+ai-support-api-7f9859d77-vjh9z   902m         726Mi           
+NAME                             READY   STATUS    RESTARTS   AGE     IP            NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-7f9859d77-7k5cm   1/1     Running   0          3m27s   10.244.1.17   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-swcqc   1/1     Running   0          3m27s   10.244.1.18   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-vjh9z   1/1     Running   0          5h34m   10.244.1.14   desktop-worker   <none>           <none>
+2026-12-03T12:51:18Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 175%/60%   1         3         3          29h
+NAME                             CPU(cores)   MEMORY(bytes)   
+ai-support-api-7f9859d77-7k5cm   197m         393Mi           
+ai-support-api-7f9859d77-swcqc   166m         395Mi           
+ai-support-api-7f9859d77-vjh9z   951m         727Mi           
+NAME                             READY   STATUS    RESTARTS   AGE     IP            NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-7f9859d77-7k5cm   1/1     Running   0          3m43s   10.244.1.17   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-swcqc   1/1     Running   0          3m43s   10.244.1.18   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-vjh9z   1/1     Running   0          5h34m   10.244.1.14   desktop-worker   <none>           <none>
+2026-12-03T12:51:34Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 180%/60%   1         3         3          30h
+NAME                             CPU(cores)   MEMORY(bytes)   
+ai-support-api-7f9859d77-7k5cm   202m         392Mi           
+ai-support-api-7f9859d77-swcqc   166m         395Mi           
+ai-support-api-7f9859d77-vjh9z   985m         727Mi           
+NAME                             READY   STATUS    RESTARTS   AGE     IP            NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-7f9859d77-7k5cm   1/1     Running   0          3m58s   10.244.1.17   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-swcqc   1/1     Running   0          3m58s   10.244.1.18   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-vjh9z   1/1     Running   0          5h34m   10.244.1.14   desktop-worker   <none>           <none>
+2026-12-03T12:51:49Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 167%/60%   1         3         3          30h
+NAME                             CPU(cores)   MEMORY(bytes)   
+ai-support-api-7f9859d77-7k5cm   163m         392Mi           
+ai-support-api-7f9859d77-swcqc   166m         395Mi           
+ai-support-api-7f9859d77-vjh9z   926m         728Mi           
+NAME                             READY   STATUS    RESTARTS   AGE     IP            NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-7f9859d77-7k5cm   1/1     Running   0          4m13s   10.244.1.17   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-swcqc   1/1     Running   0          4m13s   10.244.1.18   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-vjh9z   1/1     Running   0          5h35m   10.244.1.14   desktop-worker   <none>           <none>
+2026-12-03T12:52:04Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 158%/60%   1         3         3          30h
+NAME                             CPU(cores)   MEMORY(bytes)   
+ai-support-api-7f9859d77-7k5cm   184m         393Mi           
+ai-support-api-7f9859d77-swcqc   148m         394Mi           
+ai-support-api-7f9859d77-vjh9z   881m         727Mi           
+NAME                             READY   STATUS    RESTARTS   AGE     IP            NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-7f9859d77-7k5cm   1/1     Running   0          4m29s   10.244.1.17   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-swcqc   1/1     Running   0          4m29s   10.244.1.18   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-vjh9z   1/1     Running   0          5h35m   10.244.1.14   desktop-worker   <none>           <none>
+2026-12-03T12:52:20Z
+NAME             REFERENCE                   TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+ai-support-api   Deployment/ai-support-api   cpu: 161%/60%   1         3         3          30h
+NAME                             CPU(cores)   MEMORY(bytes)   
+ai-support-api-7f9859d77-7k5cm   157m         393Mi           
+ai-support-api-7f9859d77-swcqc   148m         394Mi           
+ai-support-api-7f9859d77-vjh9z   873m         730Mi           
+NAME                             READY   STATUS    RESTARTS   AGE     IP            NODE             NOMINATED NODE   READINESS GATES
+ai-support-api-7f9859d77-7k5cm   1/1     Running   0          4m44s   10.244.1.17   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-swcqc   1/1     Running   0          4m44s   10.244.1.18   desktop-worker   <none>           <none>
+ai-support-api-7f9859d77-vjh9z   1/1     Running   0          5h35m   10.244.1.14   desktop-worker   <none>           <none>

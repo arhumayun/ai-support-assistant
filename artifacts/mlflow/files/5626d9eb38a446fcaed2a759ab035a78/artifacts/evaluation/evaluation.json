@@ -1,0 +1,1401 @@
+{
+  "confusion_matrix": [
+    [
+      15,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      30,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      31,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      20,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      24
+    ]
+  ],
+  "labels": [
+    "Careers",
+    "Facilities",
+    "Finance",
+    "IT",
+    "Registry"
+  ],
+  "metrics": {
+    "accuracy": 1.0,
+    "expected_calibration_error": 0.030803529506434724,
+    "macro_f1": 1.0,
+    "top_k_accuracy": 1.0
+  },
+  "per_department": {
+    "Careers": {
+      "f1": 1.0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "Facilities": {
+      "f1": 1.0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "Finance": {
+      "f1": 1.0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "IT": {
+      "f1": 1.0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "Registry": {
+      "f1": 1.0,
+      "precision": 1.0,
+      "recall": 1.0
+    }
+  },
+  "predictions": [
+    {
+      "actual_department": "Registry",
+      "confidence": 0.9704188194126235,
+      "predicted_department": "Registry",
+      "ticket_id": "STU-000275",
+      "top_k_departments": [
+        "Registry",
+        "Finance",
+        "Careers"
+      ]
+    },
+    {
+      "actual_department": "Finance",
+      "confidence": 0.9702332033746272,
+      "predicted_department": "Finance",
+      "ticket_id": "STU-000473",
+      "top_k_departments": [
+        "Finance",
+        "Registry",
+        "IT"
+      ]
+    },
+    {
+      "actual_department": "Careers",
+      "confidence": 0.9668894754597053,
+      "predicted_department": "Careers",
+      "ticket_id": "STU-000531",
+      "top_k_departments": [
+        "Careers",
+        "Registry",
+        "IT"
+      ]
+    },
+    {
+      "actual_department": "Facilities",
+      "confidence": 0.9747171865130517,
+      "predicted_department": "Facilities",
+      "ticket_id": "STU-000527",
+      "top_k_departments": [
+        "Facilities",
+        "IT",
+        "Finance"
+      ]
+    },
+    {
+      "actual_department": "Careers",
+      "confidence": 0.9715291882675476,
+      "predicted_department": "Careers",
+      "ticket_id": "STU-000411",
+      "top_k_departments": [
+        "Careers",
+        "Finance",
+        "Registry"
+      ]
+    },
+    {
+      "actual_department": "Finance",
+      "confidence": 0.9657202239537382,
+      "predicted_department": "Finance",
+      "ticket_id": "STU-000428",
+      "top_k_departments": [
+        "Finance",
+        "IT",
+        "Facilities"
+      ]
+    },
+    {
+      "actual_department": "IT",
+      "confidence": 0.9654615922820297,
+      "predicted_department": "IT",
+      "ticket_id": "STU-000289",
+      "top_k_departments": [
+        "IT",
+        "Facilities",
+        "Careers"
+      ]
+    },
+    {
+      "actual_department": "Facilities",
+      "confidence": 0.9747171865130517,
+      "predicted_department": "Facilities",
+      "ticket_id": "STU-000462",
+      "top_k_departments": [
+        "Facilities",
+        "IT",
+        "Finance"
+      ]
+    },
+    {
+      "actual_department": "Registry",
+      "confidence": 0.9737426855940761,
+      "predicted_department": "Registry",
+      "ticket_id": "STU-000130",
+      "top_k_departments": [
+        "Registry",
+        "IT",
+        "Facilities"
+      ]
+    },
+    {
+      "actual_department": "Finance",
+      "confidence": 0.980198621235111,
+      "predicted_department": "Finance",
+      "ticket_id": "STU-000423",
+      "top_k_departments": [
+        "Finance",
+        "Facilities",
+        "IT"
+      ]
+    },
+    {
+      "actual_department": "IT",
+      "confidence": 0.9754164058505208,
+      "predicted_department": "IT",
+      "ticket_id": "STU-000084",
+      "top_k_departments": [
+        "IT",
+        "Registry",
+        "Facilities"
+      ]
+    },
+    {
+      "actual_department": "Registry",
+      "confidence": 0.9677680155819843,
+      "predicted_department": "Registry",
+      "ticket_id": "STU-000255",
+      "top_k_departments": [
+        "Registry",
+        "IT",
+        "Finance"
+      ]
+    },
+    {
+      "actual_department": "Careers",
+      "confidence": 0.9767736844407305,
+      "predicted_department": "Careers",
+      "ticket_id": "STU-000236",
+      "top_k_departments": [
+        "Careers",
+        "IT",
+        "Facilities"
+      ]
+    },
+    {
+      "actual_department": "Facilities",
+      "confidence": 0.9635277179057644,
+      "predicted_department": "Facilities",
+      "ticket_id": "STU-000197",
+      "top_k_departments": [
+        "Facilities",
+        "IT",
+        "Registry"
+      ]
+    },
+    {
+      "actual_department": "Finance",
+      "confidence": 0.9702332033746272,
+      "predicted_department": "Finance",
+      "ticket_id": "STU-000363",
+      "top_k_departments": [
+        "Finance",
+        "Registry",
+        "IT"
+      ]
+    },
+    {
+      "actual_department": "IT",
+      "confidence": 0.9759343109090733,
+      "predicted_department": "IT",
+      "ticket_id": "STU-000544",
+      "top_k_departments": [
+        "IT",
+        "Registry",
+        "Careers"
+      ]
+    },
+    {
+      "actual_department": "IT",
+      "confidence": 0.9754164058505208,
+      "predicted_department": "IT",
+      "ticket_id": "STU-000174",
+      "top_k_departments": [
+        "IT",
+        "Registry",
+        "Facilities"
+      ]
+    },
+    {
+      "actual_department": "Careers",
+      "confidence": 0.9718694540936388,
+      "predicted_department": "Careers",
+      "ticket_id": "STU-000076",
+      "top_k_departments": [
+        "Careers",
+        "IT",
+        "Registry"
+      ]
+    },
+    {
+      "actual_department": "Registry",
+      "confidence": 0.9737426855940761,
+      "predicted_department": "Registry",
+      "ticket_id": "STU-000235",
+      "top_k_departments": [
+        "Registry",
+        "IT",
+        "Facilities"
+      ]
+    },
+    {
+      "actual_department": "Facilities",
+      "confidence": 0.966079279316629,
+      "predicted_department": "Facilities",
+      "ticket_id": "STU-000422",
+      "top_k_departments": [
+        "Facilities",
+        "IT",
+        "Finance"
+      ]
+    },
+    {
+      "actual_department": "Finance",
+      "confidence": 0.9702332033746272,
+      "predicted_department": "Finance",
+      "ticket_id": "STU-000223",
+      "top_k_departments": [
+        "Finance",
+        "Registry",
+        "IT"
+      ]
+    },
+    {
+      "actual_department": "Facilities",
+      "confidence": 0.9635277179057644,
+      "predicted_department": "Facilities",
+      "ticket_id": "STU-000307",
+      "top_k_departments": [
+        "Facilities",
+        "IT",
+        "Registry"
+      ]
+    },
+    {
+      "actual_department": "Finance",
+      "confidence": 0.9657202239537382,
+      "predicted_department": "Finance",
+      "ticket_id": "STU-000308",
+      "top_k_departments": [
+        "Finance",
+        "IT",
+        "Facilities"
+      ]
+    },
+    {
+      "actual_department": "Facilities",
+      "confidence": 0.9635277179057644,
+      "predicted_department": "Facilities",
+      "ticket_id": "STU-000417",
+      "top_k_departments": [
+        "Facilities",
+        "IT",
+        "Registry"
+      ]
+    },
+    {
+      "actual_department": "Finance",
+      "confidence": 0.9717637263332153,
+      "predicted_department": "Finance",
+      "ticket_id": "STU-000243",
+      "top_k_departments": [
+        "Finance",
+        "Registry",
+        "Careers"
+      ]
+    },
+    {
+      "actual_department": "Facilities",
+      "confidence": 0.966079279316629,
+      "predicted_department": "Facilities",
+      "ticket_id": "STU-000412",
+      "top_k_departments": [
+        "Facilities",
+        "IT",
+        "Finance"
+      ]
+    },
+    {
+      "actual_department": "IT",
+      "confidence": 0.9654615922820297,
+      "predicted_department": "IT",
+      "ticket_id": "STU-000264",
+      "top_k_departments": [
+        "IT",
+        "Facilities",
+        "Careers"
+      ]
+    },
+    {
+      "actual_department": "Facilities",
+      "confidence": 0.9635277179057644,
+      "predicted_department": "Facilities",
+      "ticket_id": "STU-000152",
+      "top_k_departments": [
+        "Facilities",
+        "IT",
+        "Registry"
+      ]
+    },
+    {
+      "actual_department": "Facilities",
+      "confidence": 0.966079279316629,
+      "predicted_department": "Facilities",
+      "ticket_id": "STU-000327",
+      "top_k_departments": [
+        "Facilities",
+        "IT",
+        "Finance"
+      ]
+    },
+    {
+      "actual_department": "Finance",
+      "confidence": 0.9717637263332153,
+      "predicted_department": "Finance",
+      "ticket_id": "STU-000043",
+      "top_k_departments": [
+        "Finance",
+        "Registry",
+        "Careers"
+      ]
+    },
+    {
+      "actual_department": "Finance",
+      "confidence": 0.9657202239537382,
+      "predicted_department": "Finance",
+      "ticket_id": "STU-000083",
+      "top_k_departments": [
+        "Finance",
+        "IT",
+        "Facilities"
+      ]
+    },
+    {
+      "actual_department": "IT",
+      "confidence": 0.9654615922820297,
+      "predicted_department": "IT",
+      "ticket_id": "STU-000164",
+      "top_k_departments": [
+        "IT",
+        "Facilities",
+        "Careers"
+      ]
+    },
+    {
+      "actual_department": "Finance",
+      "confidence": 0.9717637263332153,
+      "predicted_department": "Finance",
+      "ticket_id": "STU-000383",
+      "top_k_departments": [
+        "Finance",
+        "Registry",
+        "Careers"
+      ]
+    },
+    {
+      "actual_department": "Finance",
+      "confidence": 0.9657202239537382,
+      "predicted_department": "Finance",
+      "ticket_id": "STU-000168",
+      "top_k_departments": [
+        "Finance",
+        "IT",
+        "Facilities"
+      ]
+    },
+    {
+      "actual_department": "IT",
+      "confidence": 0.9522330344962198,
+      "predicted_department": "IT",
+      "ticket_id": "STU-000589",
+      "top_k_departments": [
+        "IT",
+        "Careers",
+        "Registry"
+      ]
+    },
+    {
+      "actual_department": "Facilities",
+      "confidence": 0.9635277179057644,
+      "predicted_department": "Facilities",
+      "ticket_id": "STU-000397",
+      "top_k_departments": [
+        "Facilities",
+        "IT",
+        "Registry"
+      ]
+    },
+    {
+      "actual_department": "Finance",
+      "confidence": 0.980198621235111,
+      "predicted_department": "Finance",
+      "ticket_id": "STU-000128",
+      "top_k_departments": [
+        "Finance",
+        "Facilities",
+        "IT"
+      ]
+    },
+    {
+      "actual_department": "Facilities",
+      "confidence": 0.9562728024675441,
+      "predicted_department": "Facilities",
+      "ticket_id": "STU-000132",
+      "top_k_departments": [
+        "Facilities",
+        "Careers",
+        "Finance"
+      ]
+    },
+    {
+      "actual_department": "IT",
+      "confidence": 0.9364316188298333,
+      "predicted_department": "IT",
+      "ticket_id": "STU-000019",
+      "top_k_departments": [
+        "IT",
+        "Facilities",
+        "Careers"
+      ]
+    },
+    {
+      "actual_department": "Registry",
+      "confidence": 0.9677680155819843,
+      "predicted_department": "Registry",
+      "ticket_id": "STU-000015",
+      "top_k_departments": [
+        "Registry",
+        "IT",
+        "Finance"
+      ]
+    },
+    {
+      "actual_department": "Registry",
+      "confidence": 0.9677680155819843,
+      "predicted_department": "Registry",
+      "ticket_id": "STU-000555",
+      "top_k_departments": [
+        "Registry",
+        "IT",
+        "Finance"
+      ]
+    },
+    {
+      "actual_department": "Facilities",
+      "confidence": 0.966079279316629,
+      "predicted_department": "Facilities",
+      "ticket_id": "STU-000437",
+      "top_k_departments": [
+        "Facilities",
+        "IT",
+        "Finance"
+      ]
+    },
+    {
+      "actual_department": "Finance",
+      "confidence": 0.9657202239537382,
+      "predicted_department": "Finance",
+      "ticket_id": "STU-000573",
+      "top_k_departments": [
+        "Finance",
+        "IT",
+        "Facilities"
+      ]
+    },
+    {
+      "actual_department": "Facilities",
+      "confidence": 0.9635277179057644,
+      "predicted_department": "Facilities",
+      "ticket_id": "STU-000427",
+      "top_k_departments": [
+        "Facilities",
+        "IT",
+        "Registry"
+      ]
+    },
+    {
+      "actual_department": "Registry",
+      "confidence": 0.9677680155819843,
+      "predicted_department": "Registry",
+      "ticket_id": "STU-000430",
+      "top_k_departments": [
+        "Registry",
+        "IT",
+        "Finance"
+      ]
+    },
+    {
+      "actual_department": "IT",
+      "confidence": 0.9522330344962198,
+      "predicted_department": "IT",
+      "ticket_id": "STU-000594",
+      "top_k_departments": [
+        "IT",
+        "Careers",
+        "Registry"
+      ]
+    },
+    {
+      "actual_department": "Registry",
+      "confidence": 0.9490800521760876,
+      "predicted_department": "Registry",
+      "ticket_id": "STU-000595",
+      "top_k_departments": [
+        "Registry",
+        "Finance",
+        "Careers"
+      ]
+    },
+    {
+      "actual_department": "Facilities",
+      "confidence": 0.9744612452983908,
+      "predicted_department": "Facilities",
+      "ticket_id": "STU-000472",
+      "top_k_departments": [
+        "Facilities",
+        "Careers",
+        "IT"
+      ]
+    },
+    {
+      "actual_department": "Finance",
+      "confidence": 0.980198621235111,
+      "predicted_department": "Finance",
+      "ticket_id": "STU-000528",
+      "top_k_departments": [
+        "Finance",
+        "Facilities",
+        "IT"
+      ]
+    },
+    {
+      "actual_department": "Careers",
+      "confidence": 0.9718694540936388,
+      "predicted_department": "Careers",
+      "ticket_id": "STU-000006",
+      "top_k_departments": [
+        "Careers",
+        "IT",
+        "Registry"
+      ]
+    },
+    {
+      "actual_department": "IT",
+      "confidence": 0.9522330344962198,
+      "predicted_department": "IT",
+      "ticket_id": "STU-000459",
+      "top_k_departments": [
+        "IT",
+        "Careers",
+        "Registry"
+      ]
+    },
+    {
+      "actual_department": "Careers",
+      "confidence": 0.9715291882675476,
+      "predicted_department": "Careers",
+      "ticket_id": "STU-000581",
+      "top_k_departments": [
+        "Careers",
+        "Finance",
+        "Registry"
+      ]
+    },
+    {
+      "actual_department": "Finance",
+      "confidence": 0.9657202239537382,
+      "predicted_department": "Finance",
+      "ticket_id": "STU-000553",
+      "top_k_departments": [
+        "Finance",
+        "IT",
+        "Facilities"
+      ]
+    },
+    {
+      "actual_department": "Finance",
+      "confidence": 0.9657202239537382,
+      "predicted_department": "Finance",
+      "ticket_id": "STU-000048",
+      "top_k_departments": [
+        "Finance",
+        "IT",
+        "Facilities"
+      ]
+    },
+    {
+      "actual_department": "Finance",
+      "confidence": 0.9717637263332153,
+      "predicted_department": "Finance",
+      "ticket_id": "STU-000503",
+      "top_k_departments": [
+        "Finance",
+        "Registry",
+        "Careers"
+      ]
+    },
+    {
+      "actual_department": "Facilities",
+      "confidence": 0.9747171865130517,
+      "predicted_department": "Facilities",
+      "ticket_id": "STU-000077",
+      "top_k_departments": [
+        "Facilities",
+        "IT",
+        "Finance"
+      ]
+    },
+    {
+      "actual_department": "Facilities",
+      "confidence": 0.9747171865130517,
+      "predicted_department": "Facilities",
+      "ticket_id": "STU-000192",
+      "top_k_departments": [
+        "Facilities",
+        "IT",
+        "Finance"
+      ]
+    },
+    {
+      "actual_department": "Facilities",
+      "confidence": 0.9744612452983908,
+      "predicted_department": "Facilities",
+      "ticket_id": "STU-000282",
+      "top_k_departments": [
+        "Facilities",
+        "Careers",
+        "IT"
+      ]
+    },
+    {
+      "actual_department": "Careers",
+      "confidence": 0.9715291882675476,
+      "predicted_department": "Careers",
+      "ticket_id": "STU-000156",
+      "top_k_departments": [
+        "Careers",
+        "Finance",
+        "Registry"
+      ]
+    },
+    {
+      "actual_department": "Facilities",
+      "confidence": 0.9744612452983908,
+      "predicted_department": "Facilities",
+      "ticket_id": "STU-000062",
+      "top_k_departments": [
+        "Facilities",
+        "Careers",
+        "IT"
+      ]
+    },
+    {
+      "actual_department": "Registry",
+      "confidence": 0.9737426855940761,
+      "predicted_department": "Registry",
+      "ticket_id": "STU-000405",
+      "top_k_departments": [
+        "Registry",
+        "IT",
+        "Facilities"
+      ]
+    },
+    {
+      "actual_department": "IT",
+      "confidence": 0.9754164058505208,
+      "predicted_department": "IT",
+      "ticket_id": "STU-000014",
+      "top_k_departments": [
+        "IT",
+        "Registry",
+        "Facilities"
+      ]
+    },
+    {
+      "actual_department": "Finance",
+      "confidence": 0.9717637263332153,
+      "predicted_department": "Finance",
+      "ticket_id": "STU-000188",
+      "top_k_departments": [
+        "Finance",
+        "Registry",
+        "Careers"
+      ]
+    },
+    {
+      "actual_department": "Finance",
+      "confidence": 0.9657202239537382,
+      "predicted_department": "Finance",
+      "ticket_id": "STU-000368",
+      "top_k_departments": [
+        "Finance",
+        "IT",
+        "Facilities"
+      ]
+    },
+    {
+      "actual_department": "Finance",
+      "confidence": 0.980198621235111,
+      "predicted_department": "Finance",
+      "ticket_id": "STU-000033",
+      "top_k_departments": [
+        "Finance",
+        "Facilities",
+        "IT"
+      ]
+    },
+    {
+      "actual_department": "Registry",
+      "confidence": 0.9704188194126235,
+      "predicted_department": "Registry",
+      "ticket_id": "STU-000590",
+      "top_k_departments": [
+        "Registry",
+        "Finance",
+        "Careers"
+      ]
+    },
+    {
+      "actual_department": "Facilities",
+      "confidence": 0.9747171865130517,
+      "predicted_department": "Facilities",
+      "ticket_id": "STU-000357",
+      "top_k_departments": [
+        "Facilities",
+        "IT",
+        "Finance"
+      ]
+    },
+    {
+      "actual_department": "Finance",
+      "confidence": 0.9717637263332153,
+      "predicted_department": "Finance",
+      "ticket_id": "STU-000468",
+      "top_k_departments": [
+        "Finance",
+        "Registry",
+        "Careers"
+      ]
+    },
+    {
+      "actual_department": "Facilities",
+      "confidence": 0.9744612452983908,
+      "predicted_department": "Facilities",
+      "ticket_id": "STU-000377",
+      "top_k_departments": [
+        "Facilities",
+        "Careers",
+        "IT"
+      ]
+    },
+    {
+      "actual_department": "Careers",
+      "confidence": 0.9668894754597053,
+      "predicted_department": "Careers",
+      "ticket_id": "STU-000181",
+      "top_k_departments": [
+        "Careers",
+        "Registry",
+        "IT"
+      ]
+    },
+    {
+      "actual_department": "IT",
+      "confidence": 0.9759343109090733,
+      "predicted_department": "IT",
+      "ticket_id": "STU-000569",
+      "top_k_departments": [
+        "IT",
+        "Registry",
+        "Careers"
+      ]
+    },
+    {
+      "actual_department": "Finance",
+      "confidence": 0.9702332033746272,
+      "predicted_department": "Finance",
+      "ticket_id": "STU-000398",
+      "top_k_departments": [
+        "Finance",
+        "Registry",
+        "IT"
+      ]
+    },
+    {
+      "actual_department": "Finance",
+      "confidence": 0.9657202239537382,
+      "predicted_department": "Finance",
+      "ticket_id": "STU-000318",
+      "top_k_departments": [
+        "Finance",
+        "IT",
+        "Facilities"
+      ]
+    },
+    {
+      "actual_department": "Registry",
+      "confidence": 0.9704188194126235,
+      "predicted_department": "Registry",
+      "ticket_id": "STU-000250",
+      "top_k_departments": [
+        "Registry",
+        "Finance",
+        "Careers"
+      ]
+    },
+    {
+      "actual_department": "Facilities",
+      "confidence": 0.9635277179057644,
+      "predicted_department": "Facilities",
+      "ticket_id": "STU-000402",
+      "top_k_departments": [
+        "Facilities",
+        "IT",
+        "Registry"
+      ]
+    },
+    {
+      "actual_department": "Registry",
+      "confidence": 0.9737426855940761,
+      "predicted_department": "Registry",
+      "ticket_id": "STU-000135",
+      "top_k_departments": [
+        "Registry",
+        "IT",
+        "Facilities"
+      ]
+    },
+    {
+      "actual_department": "Registry",
+      "confidence": 0.9677680155819843,
+      "predicted_department": "Registry",
+      "ticket_id": "STU-000050",
+      "top_k_departments": [
+        "Registry",
+        "IT",
+        "Finance"
+      ]
+    },
+    {
+      "actual_department": "IT",
+      "confidence": 0.9522330344962198,
+      "predicted_department": "IT",
+      "ticket_id": "STU-000349",
+      "top_k_departments": [
+        "IT",
+        "Careers",
+        "Registry"
+      ]
+    },
+    {
+      "actual_department": "IT",
+      "confidence": 0.9754164058505208,
+      "predicted_department": "IT",
+      "ticket_id": "STU-000334",
+      "top_k_departments": [
+        "IT",
+        "Registry",
+        "Facilities"
+      ]
+    },
+    {
+      "actual_department": "Registry",
+      "confidence": 0.9737426855940761,
+      "predicted_department": "Registry",
+      "ticket_id": "STU-000580",
+      "top_k_departments": [
+        "Registry",
+        "IT",
+        "Facilities"
+      ]
+    },
+    {
+      "actual_department": "Facilities",
+      "confidence": 0.966079279316629,
+      "predicted_department": "Facilities",
+      "ticket_id": "STU-000047",
+      "top_k_departments": [
+        "Facilities",
+        "IT",
+        "Finance"
+      ]
+    },
+    {
+      "actual_department": "Finance",
+      "confidence": 0.9657202239537382,
+      "predicted_department": "Finance",
+      "ticket_id": "STU-000028",
+      "top_k_departments": [
+        "Finance",
+        "IT",
+        "Facilities"
+      ]
+    },
+    {
+      "actual_department": "Facilities",
+      "confidence": 0.9747171865130517,
+      "predicted_department": "Facilities",
+      "ticket_id": "STU-000177",
+      "top_k_departments": [
+        "Facilities",
+        "IT",
+        "Finance"
+      ]
+    },
+    {
+      "actual_department": "IT",
+      "confidence": 0.9759343109090733,
+      "predicted_department": "IT",
+      "ticket_id": "STU-000044",
+      "top_k_departments": [
+        "IT",
+        "Registry",
+        "Careers"
+      ]
+    },
+    {
+      "actual_department": "Careers",
+      "confidence": 0.9767736844407305,
+      "predicted_department": "Careers",
+      "ticket_id": "STU-000096",
+      "top_k_departments": [
+        "Careers",
+        "IT",
+        "Facilities"
+      ]
+    },
+    {
+      "actual_department": "Careers",
+      "confidence": 0.9715291882675476,
+      "predicted_department": "Careers",
+      "ticket_id": "STU-000566",
+      "top_k_departments": [
+        "Careers",
+        "Finance",
+        "Registry"
+      ]
+    },
+    {
+      "actual_department": "Facilities",
+      "confidence": 0.966079279316629,
+      "predicted_department": "Facilities",
+      "ticket_id": "STU-000432",
+      "top_k_departments": [
+        "Facilities",
+        "IT",
+        "Finance"
+      ]
+    },
+    {
+      "actual_department": "Careers",
+      "confidence": 0.9668894754597053,
+      "predicted_department": "Careers",
+      "ticket_id": "STU-000546",
+      "top_k_departments": [
+        "Careers",
+        "Registry",
+        "IT"
+      ]
+    },
+    {
+      "actual_department": "IT",
+      "confidence": 0.9522330344962198,
+      "predicted_department": "IT",
+      "ticket_id": "STU-000249",
+      "top_k_departments": [
+        "IT",
+        "Careers",
+        "Registry"
+      ]
+    },
+    {
+      "actual_department": "Finance",
+      "confidence": 0.980198621235111,
+      "predicted_department": "Finance",
+      "ticket_id": "STU-000533",
+      "top_k_departments": [
+        "Finance",
+        "Facilities",
+        "IT"
+      ]
+    },
+    {
+      "actual_department": "Finance",
+      "confidence": 0.9717637263332153,
+      "predicted_department": "Finance",
+      "ticket_id": "STU-000508",
+      "top_k_departments": [
+        "Finance",
+        "Registry",
+        "Careers"
+      ]
+    },
+    {
+      "actual_department": "Facilities",
+      "confidence": 0.9747171865130517,
+      "predicted_department": "Facilities",
+      "ticket_id": "STU-000202",
+      "top_k_departments": [
+        "Facilities",
+        "IT",
+        "Finance"
+      ]
+    },
+    {
+      "actual_department": "Finance",
+      "confidence": 0.9702332033746272,
+      "predicted_department": "Finance",
+      "ticket_id": "STU-000288",
+      "top_k_departments": [
+        "Finance",
+        "Registry",
+        "IT"
+      ]
+    },
+    {
+      "actual_department": "Facilities",
+      "confidence": 0.9744612452983908,
+      "predicted_department": "Facilities",
+      "ticket_id": "STU-000592",
+      "top_k_departments": [
+        "Facilities",
+        "Careers",
+        "IT"
+      ]
+    },
+    {
+      "actual_department": "Registry",
+      "confidence": 0.9687013674308949,
+      "predicted_department": "Registry",
+      "ticket_id": "STU-000340",
+      "top_k_departments": [
+        "Registry",
+        "IT",
+        "Careers"
+      ]
+    },
+    {
+      "actual_department": "Careers",
+      "confidence": 0.9767736844407305,
+      "predicted_department": "Careers",
+      "ticket_id": "STU-000576",
+      "top_k_departments": [
+        "Careers",
+        "IT",
+        "Facilities"
+      ]
+    },
+    {
+      "actual_department": "Registry",
+      "confidence": 0.9677680155819843,
+      "predicted_department": "Registry",
+      "ticket_id": "STU-000005",
+      "top_k_departments": [
+        "Registry",
+        "IT",
+        "Finance"
+      ]
+    },
+    {
+      "actual_department": "Registry",
+      "confidence": 0.9704188194126235,
+      "predicted_department": "Registry",
+      "ticket_id": "STU-000535",
+      "top_k_departments": [
+        "Registry",
+        "Finance",
+        "Careers"
+      ]
+    },
+    {
+      "actual_department": "Registry",
+      "confidence": 0.9687013674308949,
+      "predicted_department": "Registry",
+      "ticket_id": "STU-000380",
+      "top_k_departments": [
+        "Registry",
+        "IT",
+        "Careers"
+      ]
+    },
+    {
+      "actual_department": "Registry",
+      "confidence": 0.9687013674308949,
+      "predicted_department": "Registry",
+      "ticket_id": "STU-000010",
+      "top_k_departments": [
+        "Registry",
+        "IT",
+        "Careers"
+      ]
+    },
+    {
+      "actual_department": "Facilities",
+      "confidence": 0.9635277179057644,
+      "predicted_department": "Facilities",
+      "ticket_id": "STU-000212",
+      "top_k_departments": [
+        "Facilities",
+        "IT",
+        "Registry"
+      ]
+    },
+    {
+      "actual_department": "Registry",
+      "confidence": 0.9704188194126235,
+      "predicted_department": "Registry",
+      "ticket_id": "STU-000095",
+      "top_k_departments": [
+        "Registry",
+        "Finance",
+        "Careers"
+      ]
+    },
+    {
+      "actual_department": "Finance",
+      "confidence": 0.9717637263332153,
+      "predicted_department": "Finance",
+      "ticket_id": "STU-000268",
+      "top_k_departments": [
+        "Finance",
+        "Registry",
+        "Careers"
+      ]
+    },
+    {
+      "actual_department": "Finance",
+      "confidence": 0.9657202239537382,
+      "predicted_department": "Finance",
+      "ticket_id": "STU-000133",
+      "top_k_departments": [
+        "Finance",
+        "IT",
+        "Facilities"
+      ]
+    },
+    {
+      "actual_department": "IT",
+      "confidence": 0.9759343109090733,
+      "predicted_department": "IT",
+      "ticket_id": "STU-000074",
+      "top_k_departments": [
+        "IT",
+        "Registry",
+        "Careers"
+      ]
+    },
+    {
+      "actual_department": "Facilities",
+      "confidence": 0.9635277179057644,
+      "predicted_department": "Facilities",
+      "ticket_id": "STU-000517",
+      "top_k_departments": [
+        "Facilities",
+        "IT",
+        "Registry"
+      ]
+    },
+    {
+      "actual_department": "Finance",
+      "confidence": 0.9717637263332153,
+      "predicted_department": "Finance",
+      "ticket_id": "STU-000253",
+      "top_k_departments": [
+        "Finance",
+        "Registry",
+        "Careers"
+      ]
+    },
+    {
+      "actual_department": "Registry",
+      "confidence": 0.9677680155819843,
+      "predicted_department": "Registry",
+      "ticket_id": "STU-000065",
+      "top_k_departments": [
+        "Registry",
+        "IT",
+        "Finance"
+      ]
+    },
+    {
+      "actual_department": "Careers",
+      "confidence": 0.9767736844407305,
+      "predicted_department": "Careers",
+      "ticket_id": "STU-000346",
+      "top_k_departments": [
+        "Careers",
+        "IT",
+        "Facilities"
+      ]
+    },
+    {
+      "actual_department": "IT",
+      "confidence": 0.9654615922820297,
+      "predicted_department": "IT",
+      "ticket_id": "STU-000309",
+      "top_k_departments": [
+        "IT",
+        "Facilities",
+        "Careers"
+      ]
+    },
+    {
+      "actual_department": "IT",
+      "confidence": 0.9654615922820297,
+      "predicted_department": "IT",
+      "ticket_id": "STU-000189",
+      "top_k_departments": [
+        "IT",
+        "Facilities",
+        "Careers"
+      ]
+    },
+    {
+      "actual_department": "Finance",
+      "confidence": 0.9717637263332153,
+      "predicted_department": "Finance",
+      "ticket_id": "STU-000433",
+      "top_k_departments": [
+        "Finance",
+        "Registry",
+        "Careers"
+      ]
+    },
+    {
+      "actual_department": "Careers",
+      "confidence": 0.9767736844407305,
+      "predicted_department": "Careers",
+      "ticket_id": "STU-000291",
+      "top_k_departments": [
+        "Careers",
+        "IT",
+        "Facilities"
+      ]
+    },
+    {
+      "actual_department": "Facilities",
+      "confidence": 0.9747171865130517,
+      "predicted_department": "Facilities",
+      "ticket_id": "STU-000322",
+      "top_k_departments": [
+        "Facilities",
+        "IT",
+        "Finance"
+      ]
+    },
+    {
+      "actual_department": "Registry",
+      "confidence": 0.9704188194126235,
+      "predicted_department": "Registry",
+      "ticket_id": "STU-000475",
+      "top_k_departments": [
+        "Registry",
+        "Finance",
+        "Careers"
+      ]
+    },
+    {
+      "actual_department": "Careers",
+      "confidence": 0.9668894754597053,
+      "predicted_department": "Careers",
+      "ticket_id": "STU-000001",
+      "top_k_departments": [
+        "Careers",
+        "Registry",
+        "IT"
+      ]
+    },
+    {
+      "actual_department": "Registry",
+      "confidence": 0.9687013674308949,
+      "predicted_department": "Registry",
+      "ticket_id": "STU-000120",
+      "top_k_departments": [
+        "Registry",
+        "IT",
+        "Careers"
+      ]
+    },
+    {
+      "actual_department": "IT",
+      "confidence": 0.9754164058505208,
+      "predicted_department": "IT",
+      "ticket_id": "STU-000234",
+      "top_k_departments": [
+        "IT",
+        "Registry",
+        "Facilities"
+      ]
+    },
+    {
+      "actual_department": "Facilities",
+      "confidence": 0.966079279316629,
+      "predicted_department": "Facilities",
+      "ticket_id": "STU-000287",
+      "top_k_departments": [
+        "Facilities",
+        "IT",
+        "Finance"
+      ]
+    },
+    {
+      "actual_department": "Registry",
+      "confidence": 0.9737426855940761,
+      "predicted_department": "Registry",
+      "ticket_id": "STU-000090",
+      "top_k_departments": [
+        "Registry",
+        "IT",
+        "Facilities"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "dataframe_split": {
+    "columns": [
+      "ticket_subject",
+      "ticket_description"
+    ],
+    "data": [
+      [
+        "Timetable missing",
+        "My class timetable is not visible for the current term. Reference 9884."
+      ],
+      [
+        "Lost property",
+        "I left personal belongings in a classroom and need lost property help. Reference 8164."
+      ]
+    ]
+  }
+}

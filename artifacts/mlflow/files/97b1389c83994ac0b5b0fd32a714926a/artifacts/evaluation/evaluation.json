@@ -1,0 +1,63 @@
+{
+  "cases": [
+    {
+      "citations": [
+        "synthetic://student/registry#4b2c879ec3944d4c421713b40e1ac6fc"
+      ],
+      "question_id": "student-registry-q1",
+      "recall": 1.0,
+      "retrieved_document_ids": [
+        "student-registry-001"
+      ]
+    },
+    {
+      "citations": [
+        "synthetic://student/finance#9f06fb1124838389a713af525c3d6b17"
+      ],
+      "question_id": "student-finance-q1",
+      "recall": 1.0,
+      "retrieved_document_ids": [
+        "student-finance-001"
+      ]
+    },
+    {
+      "citations": [
+        "synthetic://student/it#1491ff88d71e878ada31bc33ac04f7f9"
+      ],
+      "question_id": "student-it-q1",
+      "recall": 1.0,
+      "retrieved_document_ids": [
+        "student-it-001"
+      ]
+    },
+    {
+      "citations": [
+        "synthetic://student/facilities#b3dd037c451ca992dbd630de92a6224a"
+      ],
+      "question_id": "student-facilities-q1",
+      "recall": 1.0,
+      "retrieved_document_ids": [
+        "student-facilities-001"
+      ]
+    },
+    {
+      "citations": [
+        "synthetic://student/careers#d40b68d35f570aac79203af57b42561d"
+      ],
+      "question_id": "student-careers-q1",
+      "recall": 1.0,
+      "retrieved_document_ids": [
+        "student-careers-001"
+      ]
+    }
+  ],
+  "metrics": {
+    "answer_groundedness": 1.0,
+    "citation_correctness": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "recall_at_k": 1.0,
+    "retrieval_latency_ms": 792.493575392291,
+    "unauthorized_cross_audience_rate": 0.0
+  }
+}

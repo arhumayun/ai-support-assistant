@@ -1,0 +1,6 @@
+outs:
+- md5: 8b624199c1092ee70a790b47132bd6e3.dir
+  size: 14518
+  nfiles: 12
+  hash: md5
+  path: student

@@ -1,0 +1,21 @@
+{
+  "candidate_registered": true,
+  "dvc_dataset_hash": "cad57fa7d7afd1f981fc6faf0593bdd7",
+  "environment_digest": "uv-lock:1c79a74842600144d26fa210375b0ff9334e3d769c4587978b775e2fd9c43661",
+  "evaluation_dataset_version": "167ee67a3e5cb133825ea5a7a9711b283f3510cd34af37b8e8cdb6478e1e502d",
+  "experiment_id": "1",
+  "git_commit": "37c92b9e1dcf53a52554422716c222c747d4ed33",
+  "git_dirty": true,
+  "metaflow_run_id": "1795512762062359",
+  "metrics": {
+    "accuracy": 1.0,
+    "expected_calibration_error": 0.030803529506434724,
+    "macro_f1": 1.0,
+    "top_k_accuracy": 1.0
+  },
+  "mlflow_run_id": "3ec4520e8fdf426485aff9ca4fff203a",
+  "promotion_gate_failures": [],
+  "promotion_gate_passed": true,
+  "registered_model_name": "student-department-router",
+  "registered_model_version": "4"
+}

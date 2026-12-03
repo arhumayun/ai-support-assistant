@@ -1,0 +1,21 @@
+{
+  "candidate_registered": true,
+  "dvc_dataset_hash": "e97cb3a2a671754bf12ea3a2ccea16cf",
+  "environment_digest": "uv-lock:1c79a74842600144d26fa210375b0ff9334e3d769c4587978b775e2fd9c43661",
+  "evaluation_dataset_version": "e826b1d74625d572c45ffedbbaa148965a49b196ee2ec443c3c2bce4f244aaeb",
+  "experiment_id": "2",
+  "git_commit": "37c92b9e1dcf53a52554422716c222c747d4ed33",
+  "git_dirty": true,
+  "metaflow_run_id": "1795512776413855",
+  "metrics": {
+    "accuracy": 1.0,
+    "expected_calibration_error": 0.029677372959497905,
+    "macro_f1": 1.0,
+    "top_k_accuracy": 1.0
+  },
+  "mlflow_run_id": "ac4af861adb442e980c84eb1ea0d2785",
+  "promotion_gate_failures": [],
+  "promotion_gate_passed": true,
+  "registered_model_name": "staff-department-router",
+  "registered_model_version": "3"
+}
