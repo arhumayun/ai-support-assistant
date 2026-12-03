@@ -10,7 +10,7 @@ The UOWD AI Support Assistant is a reproducible student-and-staff support system
 
 ## Demo video
 
-Demo video coming soon
+Presentation: https://uowmailedu-my.sharepoint.com/:v:/g/personal/msi538_uowmail_edu_au/IQAAUYHKBD69SJPc3WpklItzATCYZ9DRjul7DB0tivaqb8c?e=m4FmMX&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D
 
 ## Prerequisites
 
