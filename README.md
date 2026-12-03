@@ -12,6 +12,8 @@ The UOWD AI Support Assistant is a reproducible student-and-staff support system
 
 Presentation: https://uowmailedu-my.sharepoint.com/:v:/g/personal/msi538_uowmail_edu_au/IQAAUYHKBD69SJPc3WpklItzATCYZ9DRjul7DB0tivaqb8c?e=m4FmMX&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D
 
+Demo: https://uowmailedu-my.sharepoint.com/personal/msi538_uowmail_edu_au/_layouts/15/stream.aspx?id=%2Fpersonal%2Fmsi538%5Fuowmail%5Fedu%5Fau%2FDocuments%2FRecordings%2FMAAI903%5FA3%5FDemoVideo%2Emp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2Ee39706a0%2D1879%2D438d%2D821e%2Db3aad11ebc2c&ga=1
+
 ## Prerequisites
 
 - [UV](https://docs.astral.sh/uv/) 0.11.23 or compatible
