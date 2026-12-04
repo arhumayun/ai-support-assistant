@@ -10,7 +10,9 @@ The UOWD AI Support Assistant is a reproducible student-and-staff support system
 
 ## Demo video
 
-Demo video coming soon
+Presentation: https://uowmailedu-my.sharepoint.com/:v:/g/personal/msi538_uowmail_edu_au/IQAAUYHKBD69SJPc3WpklItzATCYZ9DRjul7DB0tivaqb8c?e=m4FmMX&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D
+
+Demo: https://uowmailedu-my.sharepoint.com/personal/msi538_uowmail_edu_au/_layouts/15/stream.aspx?id=%2Fpersonal%2Fmsi538%5Fuowmail%5Fedu%5Fau%2FDocuments%2FRecordings%2FMAAI903%5FA3%5FDemoVideo%2Emp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2Ee39706a0%2D1879%2D438d%2D821e%2Db3aad11ebc2c&ga=1
 
 ## Prerequisites
 
@@ -306,4 +308,8 @@ institutional SSO, managed secrets, multi-node availability, or automatic rollba
 - Saima Farooq: Assessment 2 solution architecture and project owner.
 - Additional team members: Ali Raza, Razeen Naseer, Mohammed Sohaib
 
-The Git history and this section must agree before the final assessment submission.
+Saima Farooq: solution architecture from Assessment 2, which formed the foundation of this project. Contributed to model training, the RAG knowledge-base pipeline, release evidence collection, and the preparation of operational documentation for the report.
+Ali Raza Humayun: repository setup and core implementation; citation handling in chat; Kubernetes deployment and the autoscaling.
+Mohammad Sohaib Iftikhar: router pipeline updates; deployment and monitoring rehearsal on Windows with WSL2. Report structure and editing.
+Razeen Naseer: chat API endpoints; clean-clone rehearsal and setup fixes; staff ticket data and the endpoint benchmark.
+
